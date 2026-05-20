@@ -1,0 +1,1028 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Java Developer Jobs – Bangalore (0–2 Yrs, Off-Campus)</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Segoe UI',sans-serif;background:#0f172a;color:#e2e8f0;min-height:100vh}
+  header{background:linear-gradient(135deg,#1e40af,#7c3aed);padding:28px 24px 20px;text-align:center}
+  header h1{font-size:1.9rem;font-weight:700;color:#fff;letter-spacing:.5px}
+  header p{color:#c7d2fe;margin-top:6px;font-size:.95rem}
+  .badge{display:inline-block;background:#10b981;color:#fff;padding:3px 10px;border-radius:20px;font-size:.78rem;margin-top:8px;font-weight:600}
+
+  .controls{background:#1e293b;padding:18px 24px;display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;border-bottom:1px solid #334155}
+  .ctrl-group{display:flex;flex-direction:column;gap:5px;min-width:160px}
+  .ctrl-group label{font-size:.75rem;color:#94a3b8;font-weight:600;text-transform:uppercase;letter-spacing:.5px}
+  .ctrl-group input,.ctrl-group select{background:#0f172a;border:1px solid #334155;color:#e2e8f0;padding:8px 10px;border-radius:6px;font-size:.88rem;outline:none}
+  .ctrl-group input:focus,.ctrl-group select:focus{border-color:#6366f1}
+  .ctrl-group input[type=range]{padding:4px 0;accent-color:#6366f1}
+  .range-val{font-size:.8rem;color:#6366f1;font-weight:600}
+  .btn-reset{background:#ef4444;color:#fff;border:none;padding:8px 18px;border-radius:6px;cursor:pointer;font-size:.88rem;font-weight:600;align-self:flex-end}
+  .btn-reset:hover{background:#dc2626}
+
+  .stats{background:#1e293b;padding:10px 24px;font-size:.85rem;color:#64748b;border-bottom:1px solid #334155}
+  .stats span{color:#6366f1;font-weight:700}
+
+  .table-wrap{overflow-x:auto;padding:16px 24px}
+  table{width:100%;border-collapse:collapse;min-width:1000px}
+  thead tr{background:#1e40af;color:#fff}
+  thead th{padding:11px 13px;text-align:left;font-size:.82rem;font-weight:700;text-transform:uppercase;letter-spacing:.4px;white-space:nowrap;cursor:pointer;user-select:none}
+  thead th:hover{background:#1d4ed8}
+  thead th .sort-icon{margin-left:5px;opacity:.6;font-size:.75rem}
+  tbody tr{border-bottom:1px solid #1e293b;transition:background .15s}
+  tbody tr:hover{background:#1e293b}
+  tbody tr:nth-child(even){background:#0f1a2d}
+  tbody tr:nth-child(even):hover{background:#1e293b}
+  td{padding:10px 13px;font-size:.85rem;vertical-align:middle}
+
+  .company-name{font-weight:700;color:#e2e8f0}
+  .company-type{font-size:.72rem;color:#64748b;margin-top:2px}
+  .salary{color:#10b981;font-weight:700}
+  .salary-sub{font-size:.72rem;color:#64748b}
+  .size-badge{display:inline-block;padding:2px 8px;border-radius:12px;font-size:.72rem;font-weight:600}
+  .size-startup{background:#7c3aed22;color:#a78bfa;border:1px solid #7c3aed44}
+  .size-mid{background:#0ea5e922;color:#38bdf8;border:1px solid #0ea5e944}
+  .size-large{background:#10b98122;color:#34d399;border:1px solid #10b98144}
+  .size-mnc{background:#f59e0b22;color:#fbbf24;border:1px solid #f59e0b44}
+  .career-btn{display:inline-block;background:#1e40af;color:#93c5fd;padding:4px 10px;border-radius:5px;font-size:.78rem;text-decoration:none;font-weight:600;white-space:nowrap}
+  .career-btn:hover{background:#1d4ed8;color:#fff}
+  .domain-tag{display:inline-block;padding:2px 7px;border-radius:10px;font-size:.7rem;background:#33415522;color:#94a3b8;border:1px solid #33415566}
+
+  .no-results{text-align:center;padding:60px;color:#475569;font-size:1.1rem}
+  footer{text-align:center;padding:18px;color:#334155;font-size:.78rem;background:#0a0f1e}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Java Developer Jobs – Bangalore</h1>
+  <p>Off-Campus | 0–2 Years Experience | Freshers Welcome</p>
+  <span class="badge">780+ Real Companies Listed</span>
+</header>
+
+<div class="controls">
+  <div class="ctrl-group" style="min-width:220px">
+    <label>Search Company</label>
+    <input type="text" id="searchInput" placeholder="Type company name…"/>
+  </div>
+  <div class="ctrl-group">
+    <label>Company Size</label>
+    <select id="sizeFilter">
+      <option value="">All Sizes</option>
+      <option value="Startup">Startup (&lt;200)</option>
+      <option value="Mid-Size">Mid-Size (200–2K)</option>
+      <option value="Large">Large (2K–20K)</option>
+      <option value="MNC">MNC (20K+)</option>
+    </select>
+  </div>
+  <div class="ctrl-group">
+    <label>Domain</label>
+    <select id="domainFilter">
+      <option value="">All Domains</option>
+      <option value="Product">Product</option>
+      <option value="Service">IT Service</option>
+      <option value="Fintech">Fintech</option>
+      <option value="Edtech">Edtech</option>
+      <option value="Ecommerce">E-Commerce</option>
+      <option value="Healthcare">Healthcare</option>
+      <option value="Startup">Startup</option>
+      <option value="Consulting">Consulting</option>
+      <option value="Logistics">Logistics</option>
+      <option value="Gaming">Gaming</option>
+    </select>
+  </div>
+  <div class="ctrl-group">
+    <label>Min Salary (LPA): <span class="range-val" id="salaryVal">0</span></label>
+    <input type="range" id="salaryFilter" min="0" max="20" value="0" step="1"/>
+  </div>
+  <div class="ctrl-group">
+    <label>Founded After</label>
+    <select id="yearFilter">
+      <option value="">Any Year</option>
+      <option value="2020">After 2020</option>
+      <option value="2015">After 2015</option>
+      <option value="2010">After 2010</option>
+      <option value="2000">After 2000</option>
+      <option value="1990">After 1990</option>
+    </select>
+  </div>
+  <div class="ctrl-group">
+    <label>Sort By</label>
+    <select id="sortSelect">
+      <option value="">Default</option>
+      <option value="name-asc">Company A→Z</option>
+      <option value="name-desc">Company Z→A</option>
+      <option value="salary-desc">Salary High→Low</option>
+      <option value="salary-asc">Salary Low→High</option>
+      <option value="year-asc">Oldest First</option>
+      <option value="year-desc">Newest First</option>
+      <option value="size-desc">Largest First</option>
+    </select>
+  </div>
+  <button class="btn-reset" onclick="resetFilters()">Reset</button>
+</div>
+
+<div class="stats">Showing <span id="countDisplay">0</span> companies in Bangalore hiring Java Developers (0–2 yrs, off-campus)</div>
+
+<div class="table-wrap">
+<table id="jobTable">
+  <thead>
+    <tr>
+      <th onclick="sortBy('name')">#  Company <span class="sort-icon">⇅</span></th>
+      <th onclick="sortBy('domain')">Domain <span class="sort-icon">⇅</span></th>
+      <th onclick="sortBy('salary')">Salary Range (LPA) <span class="sort-icon">⇅</span></th>
+      <th onclick="sortBy('size')">Size <span class="sort-icon">⇅</span></th>
+      <th onclick="sortBy('year')">Founded <span class="sort-icon">⇅</span></th>
+      <th>Career Page</th>
+    </tr>
+  </thead>
+  <tbody id="tableBody"></tbody>
+</table>
+<div class="no-results" id="noResults" style="display:none">No companies match your filters.</div>
+</div>
+
+<footer>Data is indicative and based on publicly available information. Always verify on official career pages. Built for job seekers in Bangalore.</footer>
+
+<script>
+const companies = [
+  // ── MNC / Large IT Services ──
+  {name:"Infosys",domain:"Service",salMin:3.6,salMax:7,size:"MNC",employees:"300K+",year:1981,career:"https://www.infosys.com/careers/"},
+  {name:"Wipro",domain:"Service",salMin:3.5,salMax:6.5,size:"MNC",employees:"250K+",year:1945,career:"https://careers.wipro.com/"},
+  {name:"TCS",domain:"Service",salMin:3.3,salMax:7,size:"MNC",employees:"600K+",year:1968,career:"https://www.tcs.com/careers"},
+  {name:"HCL Technologies",domain:"Service",salMin:3.5,salMax:7,size:"MNC",employees:"220K+",year:1976,career:"https://www.hcltech.com/careers"},
+  {name:"Accenture",domain:"Consulting",salMin:4,salMax:8,size:"MNC",employees:"700K+",year:1989,career:"https://www.accenture.com/in-en/careers"},
+  {name:"IBM India",domain:"Consulting",salMin:4,salMax:9,size:"MNC",employees:"100K+",year:1951,career:"https://www.ibm.com/in-en/employment/"},
+  {name:"Capgemini",domain:"Consulting",salMin:3.8,salMax:7.5,size:"MNC",employees:"360K+",year:1967,career:"https://www.capgemini.com/in-en/careers/"},
+  {name:"Cognizant",domain:"Service",salMin:3.6,salMax:7,size:"MNC",employees:"340K+",year:1994,career:"https://careers.cognizant.com/"},
+  {name:"Tech Mahindra",domain:"Service",salMin:3.5,salMax:7,size:"MNC",employees:"160K+",year:1986,career:"https://careers.techmahindra.com/"},
+  {name:"Mphasis",domain:"Service",salMin:4,salMax:8,size:"Large",employees:"30K+",year:2000,career:"https://careers.mphasis.com/"},
+  {name:"Mindtree",domain:"Service",salMin:4,salMax:8,size:"Large",employees:"35K+",year:1999,career:"https://www.mindtree.com/careers"},
+  {name:"L&T Technology Services",domain:"Service",salMin:4,salMax:8,size:"Large",employees:"23K+",year:2012,career:"https://www.ltts.com/careers"},
+  {name:"Hexaware Technologies",domain:"Service",salMin:3.8,salMax:7,size:"Large",employees:"28K+",year:1990,career:"https://hexaware.com/careers/"},
+  {name:"NIIT Technologies",domain:"Service",salMin:3.5,salMax:6.5,size:"Large",employees:"12K+",year:2004,career:"https://www.niit-tech.com/careers"},
+  {name:"Persistent Systems",domain:"Service",salMin:4,salMax:8.5,size:"Large",employees:"22K+",year:1990,career:"https://www.persistent.com/careers/"},
+  {name:"Zensar Technologies",domain:"Service",salMin:3.8,salMax:7,size:"Large",employees:"12K+",year:1991,career:"https://www.zensar.com/careers"},
+  {name:"Sonata Software",domain:"Service",salMin:3.5,salMax:7,size:"Mid-Size",employees:"6K+",year:1986,career:"https://www.sonata-software.com/careers"},
+  {name:"Sasken Technologies",domain:"Service",salMin:4,salMax:8,size:"Mid-Size",employees:"2K+",year:1989,career:"https://www.sasken.com/careers"},
+  {name:"KPIT Technologies",domain:"Service",salMin:4,salMax:8,size:"Large",employees:"11K+",year:1990,career:"https://www.kpit.com/careers/"},
+  {name:"Birlasoft",domain:"Service",salMin:3.8,salMax:7,size:"Large",employees:"12K+",year:2019,career:"https://www.birlasoft.com/careers"},
+  {name:"MphasiS-DXC",domain:"Service",salMin:4,salMax:8,size:"Large",employees:"20K+",year:2016,career:"https://careers.dxc.com/"},
+  {name:"Cyient",domain:"Service",salMin:3.8,salMax:7.5,size:"Large",employees:"15K+",year:1991,career:"https://www.cyient.com/careers"},
+  {name:"Tata Elxsi",domain:"Service",salMin:4.5,salMax:9,size:"Large",employees:"12K+",year:1989,career:"https://www.tataelxsi.com/careers/"},
+  {name:"LTIMINDTREE",domain:"Service",salMin:4,salMax:8,size:"Large",employees:"80K+",year:2022,career:"https://www.ltimindtree.com/careers/"},
+  {name:"Bosch India",domain:"Service",salMin:4.5,salMax:9,size:"MNC",employees:"30K+",year:1922,career:"https://www.bosch.in/careers/"},
+  {name:"SAP India",domain:"Product",salMin:8,salMax:16,size:"MNC",employees:"15K+",year:1992,career:"https://jobs.sap.com/"},
+  {name:"Oracle India",domain:"Product",salMin:7,salMax:15,size:"MNC",employees:"50K+",year:1978,career:"https://www.oracle.com/in/corporate/careers/"},
+  {name:"Cisco Systems India",domain:"Product",salMin:8,salMax:16,size:"MNC",employees:"20K+",year:1984,career:"https://jobs.cisco.com/"},
+  {name:"Siemens India",domain:"Service",salMin:5,salMax:10,size:"MNC",employees:"25K+",year:1867,career:"https://new.siemens.com/in/en/company/jobs.html"},
+  {name:"Honeywell Technology Solutions",domain:"Product",salMin:5,salMax:10,size:"MNC",employees:"8K+",year:1906,career:"https://careers.honeywell.com/"},
+  {name:"ABB India",domain:"Service",salMin:4.5,salMax:9,size:"MNC",employees:"7K+",year:1883,career:"https://careers.abb/"},
+  {name:"3M India",domain:"Service",salMin:5,salMax:10,size:"MNC",employees:"5K+",year:1902,career:"https://www.3m.com/3M/en_US/careers/"},
+  {name:"Atos India",domain:"Consulting",salMin:4,salMax:8,size:"MNC",employees:"100K+",year:1997,career:"https://atos.net/en/careers"},
+  {name:"DXC Technology",domain:"Service",salMin:4,salMax:8,size:"MNC",employees:"130K+",year:2017,career:"https://careers.dxc.com/"},
+  {name:"Unisys India",domain:"Service",salMin:4,salMax:8,size:"MNC",employees:"20K+",year:1986,career:"https://www.unisys.com/careers/"},
+  // ── Big Tech / Product ──
+  {name:"Amazon India (Bangalore)",domain:"Product",salMin:12,salMax:22,size:"MNC",employees:"100K+",year:1994,career:"https://www.amazon.jobs/"},
+  {name:"Google India",domain:"Product",salMin:15,salMax:30,size:"MNC",employees:"10K+",year:1998,career:"https://careers.google.com/"},
+  {name:"Microsoft India",domain:"Product",salMin:14,salMax:28,size:"MNC",employees:"15K+",year:1975,career:"https://careers.microsoft.com/"},
+  {name:"Meta India",domain:"Product",salMin:20,salMax:35,size:"MNC",employees:"5K+",year:2004,career:"https://www.metacareers.com/"},
+  {name:"Apple India",domain:"Product",salMin:12,salMax:25,size:"MNC",employees:"3K+",year:1976,career:"https://jobs.apple.com/"},
+  {name:"Adobe India",domain:"Product",salMin:10,salMax:20,size:"MNC",employees:"8K+",year:1982,career:"https://www.adobe.com/careers.html"},
+  {name:"VMware India",domain:"Product",salMin:10,salMax:20,size:"MNC",employees:"10K+",year:1998,career:"https://careers.vmware.com/"},
+  {name:"Salesforce India",domain:"Product",salMin:12,salMax:22,size:"MNC",employees:"10K+",year:1999,career:"https://careers.salesforce.com/"},
+  {name:"Atlassian India",domain:"Product",salMin:12,salMax:24,size:"MNC",employees:"5K+",year:2002,career:"https://www.atlassian.com/company/careers"},
+  {name:"PayPal India",domain:"Fintech",salMin:10,salMax:20,size:"MNC",employees:"5K+",year:1998,career:"https://jobsearch.paypal-corp.com/"},
+  {name:"Qualcomm India",domain:"Product",salMin:10,salMax:20,size:"MNC",employees:"5K+",year:1985,career:"https://www.qualcomm.com/company/careers"},
+  {name:"Intel India",domain:"Product",salMin:9,salMax:18,size:"MNC",employees:"7K+",year:1968,career:"https://jobs.intel.com/"},
+  {name:"Texas Instruments India",domain:"Product",salMin:8,salMax:16,size:"MNC",employees:"5K+",year:1951,career:"https://careers.ti.com/"},
+  {name:"Philips India",domain:"Healthcare",salMin:5,salMax:11,size:"MNC",employees:"10K+",year:1891,career:"https://www.careers.philips.com/"},
+  {name:"Juniper Networks India",domain:"Product",salMin:9,salMax:18,size:"MNC",employees:"2K+",year:1996,career:"https://careers.juniper.net/"},
+  {name:"NetApp India",domain:"Product",salMin:9,salMax:18,size:"MNC",employees:"3K+",year:1992,career:"https://jobs.netapp.com/"},
+  {name:"Veritas Technologies India",domain:"Product",salMin:8,salMax:16,size:"MNC",employees:"3K+",year:1982,career:"https://careers.veritas.com/"},
+  {name:"Commvault India",domain:"Product",salMin:7,salMax:14,size:"MNC",employees:"2K+",year:1996,career:"https://www.commvault.com/company/careers"},
+  // ── Indian Product / Unicorns ──
+  {name:"Flipkart",domain:"Ecommerce",salMin:10,salMax:22,size:"Large",employees:"50K+",year:2007,career:"https://www.flipkartcareers.com/"},
+  {name:"Swiggy",domain:"Logistics",salMin:10,salMax:20,size:"Large",employees:"6K+",year:2014,career:"https://careers.swiggy.com/"},
+  {name:"Zomato",domain:"Ecommerce",salMin:10,salMax:20,size:"Large",employees:"5K+",year:2008,career:"https://www.zomato.com/jobs"},
+  {name:"Ola Cabs",domain:"Logistics",salMin:9,salMax:18,size:"Large",employees:"10K+",year:2010,career:"https://www.olacabs.com/careers"},
+  {name:"Paytm",domain:"Fintech",salMin:7,salMax:16,size:"Large",employees:"15K+",year:2010,career:"https://paytm.com/careers/"},
+  {name:"Razorpay",domain:"Fintech",salMin:12,salMax:24,size:"Large",employees:"3K+",year:2014,career:"https://razorpay.com/jobs/"},
+  {name:"CRED",domain:"Fintech",salMin:14,salMax:26,size:"Mid-Size",employees:"1K+",year:2018,career:"https://careers.cred.club/"},
+  {name:"Meesho",domain:"Ecommerce",salMin:12,salMax:22,size:"Large",employees:"2K+",year:2015,career:"https://meesho.io/jobs"},
+  {name:"Unacademy",domain:"Edtech",salMin:9,salMax:18,size:"Large",employees:"5K+",year:2015,career:"https://unacademy.com/careers"},
+  {name:"Byju's",domain:"Edtech",salMin:6,salMax:14,size:"Large",employees:"25K+",year:2011,career:"https://byjus.com/jobs/"},
+  {name:"Nykaa",domain:"Ecommerce",salMin:7,salMax:14,size:"Large",employees:"4K+",year:2012,career:"https://nykaa.com/careers/"},
+  {name:"Dunzo",domain:"Logistics",salMin:8,salMax:16,size:"Mid-Size",employees:"2K+",year:2015,career:"https://www.dunzo.com/careers"},
+  {name:"Urban Company",domain:"Startup",salMin:8,salMax:16,size:"Mid-Size",employees:"2K+",year:2014,career:"https://careers.urbancompany.com/"},
+  {name:"PhonePe",domain:"Fintech",salMin:12,salMax:22,size:"Large",employees:"4K+",year:2015,career:"https://www.phonepe.com/en/careers.html"},
+  {name:"Groww",domain:"Fintech",salMin:12,salMax:22,size:"Mid-Size",employees:"2K+",year:2016,career:"https://groww.in/careers"},
+  {name:"Zerodha",domain:"Fintech",salMin:8,salMax:16,size:"Mid-Size",employees:"1.5K+",year:2010,career:"https://zerodha.com/careers/"},
+  {name:"Zetwerk",domain:"Ecommerce",salMin:8,salMax:16,size:"Mid-Size",employees:"1K+",year:2018,career:"https://zetwerk.com/careers/"},
+  {name:"Udaan",domain:"Ecommerce",salMin:9,salMax:18,size:"Mid-Size",employees:"4K+",year:2016,career:"https://udaan.com/careers.html"},
+  {name:"Freshworks",domain:"Product",salMin:10,salMax:20,size:"Large",employees:"6K+",year:2010,career:"https://www.freshworks.com/company/careers/"},
+  {name:"Zoho Corporation",domain:"Product",salMin:5,salMax:12,size:"Large",employees:"12K+",year:1996,career:"https://careers.zohocorp.com/"},
+  {name:"InMobi",domain:"Product",salMin:10,salMax:20,size:"Mid-Size",employees:"2K+",year:2007,career:"https://www.inmobi.com/company/careers/"},
+  {name:"Practo",domain:"Healthcare",salMin:7,salMax:14,size:"Mid-Size",employees:"1.5K+",year:2008,career:"https://practo.com/company/careers"},
+  {name:"Limeroad",domain:"Ecommerce",salMin:5,salMax:10,size:"Mid-Size",employees:"500+",year:2012,career:"https://limeroad.com/careers"},
+  {name:"Quikr",domain:"Ecommerce",salMin:5,salMax:10,size:"Mid-Size",employees:"2K+",year:2008,career:"https://www.quikr.com/jobs"},
+  {name:"ShopClues",domain:"Ecommerce",salMin:4,salMax:9,size:"Mid-Size",employees:"1K+",year:2011,career:"https://www.shopclues.com/careers.html"},
+  {name:"MakeMyTrip",domain:"Ecommerce",salMin:8,salMax:16,size:"Large",employees:"5K+",year:2000,career:"https://careers.makemytrip.com/"},
+  {name:"Cleartrip",domain:"Ecommerce",salMin:7,salMax:14,size:"Mid-Size",employees:"1.5K+",year:2006,career:"https://www.cleartrip.com/careers"},
+  {name:"Yatra",domain:"Ecommerce",salMin:5,salMax:10,size:"Mid-Size",employees:"1K+",year:2006,career:"https://www.yatra.com/corporate/careers.html"},
+  {name:"PolicyBazaar",domain:"Fintech",salMin:6,salMax:13,size:"Large",employees:"7K+",year:2008,career:"https://www.policybazaar.com/careers/"},
+  {name:"BankBazaar",domain:"Fintech",salMin:6,salMax:13,size:"Mid-Size",employees:"1.5K+",year:2008,career:"https://www.bankbazaar.com/careers.html"},
+  {name:"Lendingkart",domain:"Fintech",salMin:6,salMax:13,size:"Mid-Size",employees:"1K+",year:2014,career:"https://lendingkart.com/careers/"},
+  {name:"Capital Float",domain:"Fintech",salMin:6,salMax:13,size:"Mid-Size",employees:"800+",year:2013,career:"https://www.capitalfloat.com/careers"},
+  {name:"Khatabook",domain:"Fintech",salMin:10,salMax:20,size:"Mid-Size",employees:"500+",year:2019,career:"https://khatabook.com/careers/"},
+  {name:"OKCredit",domain:"Fintech",salMin:8,salMax:16,size:"Startup",employees:"300+",year:2017,career:"https://okcredit.in/careers"},
+  {name:"Jupiter Money",domain:"Fintech",salMin:10,salMax:20,size:"Startup",employees:"500+",year:2019,career:"https://jupiter.money/careers/"},
+  {name:"Fi Money",domain:"Fintech",salMin:12,salMax:22,size:"Startup",employees:"500+",year:2020,career:"https://fi.money/careers"},
+  {name:"Slice",domain:"Fintech",salMin:8,salMax:16,size:"Startup",employees:"500+",year:2016,career:"https://sliceit.com/careers/"},
+  {name:"Open Financial Technologies",domain:"Fintech",salMin:8,salMax:16,size:"Startup",employees:"500+",year:2017,career:"https://open.money/careers"},
+  {name:"Juspay",domain:"Fintech",salMin:9,salMax:18,size:"Mid-Size",employees:"1K+",year:2012,career:"https://juspay.in/careers"},
+  {name:"BillDesk",domain:"Fintech",salMin:6,salMax:12,size:"Mid-Size",employees:"1.5K+",year:2000,career:"https://www.billdesk.com/web/careers"},
+  // ── Edtech / Health ──
+  {name:"Simplilearn",domain:"Edtech",salMin:5,salMax:11,size:"Mid-Size",employees:"2K+",year:2009,career:"https://www.simplilearn.com/careers"},
+  {name:"UpGrad",domain:"Edtech",salMin:8,salMax:16,size:"Large",employees:"5K+",year:2015,career:"https://careers.upgrad.com/"},
+  {name:"WhiteHat Jr",domain:"Edtech",salMin:6,salMax:12,size:"Mid-Size",employees:"3K+",year:2018,career:"https://www.whitehatjr.com/careers"},
+  {name:"Eruditus",domain:"Edtech",salMin:9,salMax:18,size:"Mid-Size",employees:"2K+",year:2010,career:"https://eruditus.com/careers/"},
+  {name:"Vedantu",domain:"Edtech",salMin:7,salMax:14,size:"Mid-Size",employees:"2K+",year:2011,career:"https://careers.vedantu.com/"},
+  {name:"LEAD School",domain:"Edtech",salMin:6,salMax:13,size:"Mid-Size",employees:"2K+",year:2012,career:"https://www.leadschool.in/careers"},
+  {name:"Healthkart",domain:"Healthcare",salMin:6,salMax:12,size:"Mid-Size",employees:"2K+",year:2011,career:"https://www.healthkart.com/careers"},
+  {name:"1mg",domain:"Healthcare",salMin:7,salMax:14,size:"Mid-Size",employees:"2K+",year:2015,career:"https://www.1mg.com/careers"},
+  {name:"PharmEasy",domain:"Healthcare",salMin:7,salMax:14,size:"Large",employees:"5K+",year:2015,career:"https://pharmeasy.in/careers"},
+  {name:"Portea Medical",domain:"Healthcare",salMin:5,salMax:10,size:"Mid-Size",employees:"2K+",year:2013,career:"https://www.portea.com/about/careers/"},
+  {name:"Cure.fit",domain:"Healthcare",salMin:7,salMax:14,size:"Large",employees:"4K+",year:2016,career:"https://www.cure.fit/careers"},
+  {name:"Pristyn Care",domain:"Healthcare",salMin:6,salMax:12,size:"Mid-Size",employees:"2K+",year:2018,career:"https://www.pristyncare.com/careers/"},
+  {name:"Niramai",domain:"Healthcare",salMin:6,salMax:12,size:"Startup",employees:"100+",year:2016,career:"https://niramai.com/careers/"},
+  // ── Gaming / Media / Others ──
+  {name:"Games24x7",domain:"Gaming",salMin:8,salMax:16,size:"Mid-Size",employees:"1K+",year:2008,career:"https://games24x7.com/careers/"},
+  {name:"Nazara Technologies",domain:"Gaming",salMin:7,salMax:14,size:"Mid-Size",employees:"700+",year:2000,career:"https://nazara.com/careers/"},
+  {name:"Junglee Games",domain:"Gaming",salMin:8,salMax:16,size:"Mid-Size",employees:"500+",year:2012,career:"https://jungleegames.com/careers/"},
+  {name:"WinZO",domain:"Gaming",salMin:8,salMax:16,size:"Startup",employees:"300+",year:2018,career:"https://winzogames.com/careers/"},
+  {name:"Dream11",domain:"Gaming",salMin:12,salMax:22,size:"Large",employees:"2K+",year:2008,career:"https://www.dream11.com/careers"},
+  {name:"MyTeam11",domain:"Gaming",salMin:6,salMax:12,size:"Startup",employees:"300+",year:2017,career:"https://www.myteam11.com/careers"},
+  {name:"Sharechat",domain:"Product",salMin:10,salMax:20,size:"Mid-Size",employees:"2K+",year:2015,career:"https://sharechat.com/careers"},
+  {name:"Dailyhunt",domain:"Product",salMin:8,salMax:16,size:"Large",employees:"3K+",year:2009,career:"https://www.dailyhunt.in/careers"},
+  {name:"Moj (Mohalla Tech)",domain:"Product",salMin:10,salMax:20,size:"Mid-Size",employees:"1K+",year:2020,career:"https://mohalla.tech/careers"},
+  {name:"Rapido",domain:"Logistics",salMin:8,salMax:16,size:"Mid-Size",employees:"1K+",year:2015,career:"https://rapido.bike/careers/"},
+  {name:"Porter",domain:"Logistics",salMin:7,salMax:14,size:"Mid-Size",employees:"1K+",year:2014,career:"https://porter.in/careers"},
+  {name:"Rivigo",domain:"Logistics",salMin:6,salMax:13,size:"Mid-Size",employees:"2K+",year:2014,career:"https://rivigo.com/careers/"},
+  {name:"Delhivery",domain:"Logistics",salMin:6,salMax:13,size:"Large",employees:"15K+",year:2011,career:"https://www.delhivery.com/careers/"},
+  {name:"Shadowfax",domain:"Logistics",salMin:5,salMax:10,size:"Mid-Size",employees:"1K+",year:2015,career:"https://shadowfax.in/careers/"},
+  {name:"Loadshare Networks",domain:"Logistics",salMin:5,salMax:10,size:"Startup",employees:"500+",year:2016,career:"https://loadshare.net/careers/"},
+  {name:"Bounce (Wicked Ride)",domain:"Logistics",salMin:7,salMax:14,size:"Startup",employees:"800+",year:2014,career:"https://bounce.bike/careers"},
+  {name:"Vogo",domain:"Logistics",salMin:5,salMax:10,size:"Startup",employees:"400+",year:2016,career:"https://vogo.in/careers/"},
+  {name:"Yulu",domain:"Logistics",salMin:5,salMax:10,size:"Startup",employees:"400+",year:2017,career:"https://yulu.bike/careers/"},
+  {name:"Lithium Urban Technologies",domain:"Logistics",salMin:5,salMax:10,size:"Startup",employees:"300+",year:2015,career:"https://lithium.com/in/careers"},
+  {name:"Ather Energy",domain:"Startup",salMin:6,salMax:13,size:"Mid-Size",employees:"2K+",year:2013,career:"https://www.atherenergy.com/careers"},
+  {name:"Revolt Motors",domain:"Startup",salMin:5,salMax:10,size:"Startup",employees:"300+",year:2019,career:"https://www.revoltmotors.com/careers"},
+  {name:"Simple Energy",domain:"Startup",salMin:5,salMax:10,size:"Startup",employees:"300+",year:2019,career:"https://simpleenergy.in/careers"},
+  {name:"Tata 1mg",domain:"Healthcare",salMin:7,salMax:14,size:"Large",employees:"4K+",year:2015,career:"https://www.1mg.com/careers"},
+  {name:"Navi Technologies",domain:"Fintech",salMin:9,salMax:18,size:"Mid-Size",employees:"2K+",year:2018,career:"https://navi.com/careers/"},
+  {name:"Smallcase",domain:"Fintech",salMin:10,salMax:20,size:"Startup",employees:"400+",year:2015,career:"https://smallcase.com/careers/"},
+  {name:"Coin (Zerodha)",domain:"Fintech",salMin:8,salMax:16,size:"Mid-Size",employees:"500+",year:2010,career:"https://zerodha.com/careers/"},
+  {name:"Ditto Insurance",domain:"Fintech",salMin:8,salMax:15,size:"Startup",employees:"300+",year:2020,career:"https://joinditto.in/careers/"},
+  {name:"Acko Insurance",domain:"Fintech",salMin:9,salMax:18,size:"Mid-Size",employees:"1.5K+",year:2016,career:"https://www.acko.com/careers/"},
+  {name:"Digit Insurance",domain:"Fintech",salMin:8,salMax:16,size:"Mid-Size",employees:"3K+",year:2016,career:"https://www.godigit.com/careers"},
+  {name:"RenewBuy",domain:"Fintech",salMin:6,salMax:12,size:"Mid-Size",employees:"1K+",year:2015,career:"https://www.renewbuy.com/careers/"},
+  {name:"Coverfox",domain:"Fintech",salMin:5,salMax:11,size:"Startup",employees:"500+",year:2013,career:"https://www.coverfox.com/careers"},
+  {name:"Turtlemint",domain:"Fintech",salMin:7,salMax:14,size:"Mid-Size",employees:"1K+",year:2015,career:"https://turtlemint.com/careers/"},
+  {name:"InsuranceDekho",domain:"Fintech",salMin:6,salMax:12,size:"Mid-Size",employees:"500+",year:2017,career:"https://www.insurancedekho.com/careers"},
+  // ── Consulting / Analytics ──
+  {name:"McKinsey & Company India",domain:"Consulting",salMin:12,salMax:24,size:"MNC",employees:"5K+",year:1926,career:"https://www.mckinsey.com/careers"},
+  {name:"Deloitte USI",domain:"Consulting",salMin:5,salMax:12,size:"MNC",employees:"70K+",year:1845,career:"https://careers.deloitte.com/"},
+  {name:"KPMG India",domain:"Consulting",salMin:5,salMax:12,size:"MNC",employees:"20K+",year:1987,career:"https://home.kpmg/in/en/home/careers.html"},
+  {name:"EY India",domain:"Consulting",salMin:5,salMax:12,size:"MNC",employees:"35K+",year:1849,career:"https://careers.ey.com/ey/"},
+  {name:"PwC India",domain:"Consulting",salMin:5,salMax:12,size:"MNC",employees:"30K+",year:1998,career:"https://www.pwc.in/careers.html"},
+  {name:"Mu Sigma",domain:"Consulting",salMin:4,salMax:9,size:"Large",employees:"5K+",year:2004,career:"https://www.mu-sigma.com/careers/"},
+  {name:"Manthan Software",domain:"Consulting",salMin:5,salMax:11,size:"Mid-Size",employees:"1K+",year:2003,career:"https://www.manthan.com/careers/"},
+  {name:"Fractal Analytics",domain:"Consulting",salMin:7,salMax:14,size:"Mid-Size",employees:"4K+",year:2000,career:"https://fractal.ai/career/"},
+  {name:"Absolute Data",domain:"Consulting",salMin:5,salMax:10,size:"Mid-Size",employees:"800+",year:2002,career:"https://absolutedata.com/careers/"},
+  {name:"Tiger Analytics",domain:"Consulting",salMin:6,salMax:13,size:"Mid-Size",employees:"2K+",year:2011,career:"https://www.tigeranalytics.com/careers/"},
+  {name:"Brillio",domain:"Consulting",salMin:5,salMax:12,size:"Mid-Size",employees:"5K+",year:2014,career:"https://www.brillio.com/careers/"},
+  {name:"Incedo",domain:"Consulting",salMin:5,salMax:11,size:"Mid-Size",employees:"2K+",year:2012,career:"https://www.incedoinc.com/careers/"},
+  {name:"Nagarro",domain:"Consulting",salMin:5,salMax:12,size:"Large",employees:"14K+",year:1996,career:"https://www.nagarro.com/en/careers"},
+  {name:"Xchanging (DXC)",domain:"Consulting",salMin:4,salMax:9,size:"Large",employees:"10K+",year:1999,career:"https://careers.dxc.com/"},
+  {name:"Genpact India",domain:"Service",salMin:3.5,salMax:7,size:"MNC",employees:"90K+",year:1997,career:"https://www.genpact.com/careers"},
+  {name:"EXL Service",domain:"Service",salMin:3.8,salMax:8,size:"Large",employees:"32K+",year:1999,career:"https://www.exlservice.com/careers"},
+  {name:"WNS Global",domain:"Service",salMin:3.5,salMax:7,size:"Large",employees:"55K+",year:1996,career:"https://www.wns.com/careers"},
+  {name:"NIIT Limited",domain:"Edtech",salMin:3.5,salMax:7,size:"Large",employees:"5K+",year:1981,career:"https://www.niit.com/en/about-niit/careers"},
+  // ── Cloud / SaaS / DevOps ──
+  {name:"Nutanix India",domain:"Product",salMin:12,salMax:22,size:"MNC",employees:"3K+",year:2009,career:"https://www.nutanix.com/careers"},
+  {name:"Citrix India",domain:"Product",salMin:10,salMax:20,size:"MNC",employees:"3K+",year:1989,career:"https://jobs.citrix.com/"},
+  {name:"Dynatrace India",domain:"Product",salMin:9,salMax:18,size:"MNC",employees:"2K+",year:2005,career:"https://careers.dynatrace.com/"},
+  {name:"Elastic India",domain:"Product",salMin:10,salMax:20,size:"MNC",employees:"2K+",year:2012,career:"https://www.elastic.co/about/careers"},
+  {name:"Harness",domain:"Product",salMin:12,salMax:22,size:"Mid-Size",employees:"1K+",year:2017,career:"https://www.harness.io/company/careers"},
+  {name:"HashedIn by Deloitte",domain:"Consulting",salMin:7,salMax:14,size:"Mid-Size",employees:"1.5K+",year:2012,career:"https://hashedin.com/careers/"},
+  {name:"ThoughtWorks India",domain:"Consulting",salMin:6,salMax:14,size:"Large",employees:"12K+",year:1993,career:"https://www.thoughtworks.com/careers"},
+  {name:"Publicis Sapient India",domain:"Consulting",salMin:5,salMax:12,size:"MNC",employees:"15K+",year:1991,career:"https://www.publicissapient.com/careers"},
+  {name:"GlobalLogic India",domain:"Service",salMin:5,salMax:12,size:"Large",employees:"25K+",year:2000,career:"https://www.globallogic.com/in/careers/"},
+  {name:"Epam Systems India",domain:"Service",salMin:5,salMax:12,size:"MNC",employees:"50K+",year:1993,career:"https://www.epam.com/careers"},
+  {name:"Luxoft India",domain:"Service",salMin:5,salMax:12,size:"Large",employees:"20K+",year:2000,career:"https://career.luxoft.com/"},
+  {name:"NIIT Technologies (Coforge)",domain:"Service",salMin:4,salMax:9,size:"Large",employees:"20K+",year:2004,career:"https://coforge.com/careers/"},
+  {name:"Mastech Digital",domain:"Service",salMin:4,salMax:8,size:"Large",employees:"5K+",year:1988,career:"https://www.mastechdigital.com/careers/"},
+  {name:"Kellton Tech",domain:"Service",salMin:4,salMax:9,size:"Mid-Size",employees:"2K+",year:2009,career:"https://www.kelltontech.com/careers"},
+  {name:"Newgen Software",domain:"Product",salMin:4,salMax:9,size:"Mid-Size",employees:"4K+",year:1992,career:"https://www.newgensoft.com/company/careers/"},
+  {name:"Nucleus Software",domain:"Fintech",salMin:4,salMax:8,size:"Mid-Size",employees:"1.5K+",year:1986,career:"https://nucleussoftware.com/careers/"},
+  {name:"SS&C Technologies India",domain:"Fintech",salMin:5,salMax:11,size:"MNC",employees:"20K+",year:1986,career:"https://www.ssctech.com/about/careers"},
+  {name:"Fidelity National Information (FIS)",domain:"Fintech",salMin:5,salMax:11,size:"MNC",employees:"55K+",year:1968,career:"https://www.fisglobal.com/en/about-us/careers"},
+  {name:"Fiserv India",domain:"Fintech",salMin:5,salMax:11,size:"MNC",employees:"40K+",year:1984,career:"https://www.fiserv.com/en/about-fiserv/careers.html"},
+  {name:"Moengage",domain:"Product",salMin:10,salMax:20,size:"Mid-Size",employees:"1K+",year:2014,career:"https://www.moengage.com/careers/"},
+  {name:"CleverTap",domain:"Product",salMin:10,salMax:20,size:"Mid-Size",employees:"600+",year:2013,career:"https://clevertap.com/careers/"},
+  {name:"WebEngage",domain:"Product",salMin:8,salMax:16,size:"Mid-Size",employees:"500+",year:2011,career:"https://webengage.com/company/careers/"},
+  {name:"Exotel",domain:"Product",salMin:8,salMax:16,size:"Mid-Size",employees:"600+",year:2011,career:"https://exotel.com/careers/"},
+  {name:"Ozonetel",domain:"Product",salMin:7,salMax:14,size:"Mid-Size",employees:"400+",year:2007,career:"https://ozonetel.com/careers/"},
+  {name:"Seclore",domain:"Product",salMin:7,salMax:14,size:"Mid-Size",employees:"400+",year:2011,career:"https://www.seclore.com/company/careers/"},
+  {name:"Aruba Networks (HPE)",domain:"Product",salMin:9,salMax:18,size:"MNC",employees:"3K+",year:2002,career:"https://jobs.hpe.com/"},
+  {name:"F5 Networks India",domain:"Product",salMin:9,salMax:18,size:"MNC",employees:"2K+",year:1996,career:"https://f5.com/company/careers"},
+  {name:"Fortinet India",domain:"Product",salMin:8,salMax:16,size:"MNC",employees:"2K+",year:2000,career:"https://www.fortinet.com/corporate/careers"},
+  {name:"Check Point India",domain:"Product",salMin:9,salMax:18,size:"MNC",employees:"2K+",year:1993,career:"https://checkpoint.com/careers/"},
+  {name:"Palo Alto Networks India",domain:"Product",salMin:12,salMax:22,size:"MNC",employees:"4K+",year:2005,career:"https://jobs.paloaltonetworks.com/"},
+  {name:"Vectra AI",domain:"Product",salMin:10,salMax:20,size:"Mid-Size",employees:"500+",year:2012,career:"https://www.vectra.ai/about/careers"},
+  {name:"Securonix India",domain:"Product",salMin:9,salMax:18,size:"Mid-Size",employees:"1K+",year:2008,career:"https://www.securonix.com/careers/"},
+  {name:"Sumo Logic India",domain:"Product",salMin:9,salMax:18,size:"MNC",employees:"1K+",year:2010,career:"https://www.sumologic.com/company/careers/"},
+  {name:"New Relic India",domain:"Product",salMin:10,salMax:20,size:"MNC",employees:"2K+",year:2008,career:"https://newrelic.com/about/careers"},
+  {name:"Datadog India",domain:"Product",salMin:12,salMax:22,size:"MNC",employees:"5K+",year:2010,career:"https://www.datadoghq.com/careers/"},
+  {name:"Splunk India",domain:"Product",salMin:10,salMax:20,size:"MNC",employees:"5K+",year:2003,career:"https://www.splunk.com/en_us/careers.html"},
+  {name:"Apigee (Google Cloud)",domain:"Product",salMin:12,salMax:22,size:"MNC",employees:"1K+",year:2004,career:"https://careers.google.com/"},
+  {name:"MuleSoft India",domain:"Product",salMin:10,salMax:20,size:"MNC",employees:"3K+",year:2006,career:"https://careers.salesforce.com/"},
+  {name:"WSO2 India",domain:"Product",salMin:8,salMax:16,size:"Mid-Size",employees:"800+",year:2005,career:"https://wso2.com/careers/"},
+  {name:"Boomi India",domain:"Product",salMin:8,salMax:16,size:"MNC",employees:"1K+",year:2000,career:"https://boomi.com/company/careers/"},
+  {name:"TIBCO Software India",domain:"Product",salMin:8,salMax:16,size:"MNC",employees:"5K+",year:1997,career:"https://careers.tibco.com/"},
+  {name:"Red Hat India",domain:"Product",salMin:8,salMax:16,size:"MNC",employees:"5K+",year:1993,career:"https://www.redhat.com/en/jobs"},
+  {name:"JFrog India",domain:"Product",salMin:10,salMax:20,size:"MNC",employees:"1K+",year:2008,career:"https://jfrog.com/careers/"},
+  {name:"HashiCorp India",domain:"Product",salMin:12,salMax:22,size:"MNC",employees:"2K+",year:2012,career:"https://www.hashicorp.com/jobs"},
+  {name:"Puppet India",domain:"Product",salMin:8,salMax:16,size:"Mid-Size",employees:"500+",year:2005,career:"https://puppet.com/company/careers/"},
+  {name:"Chef Software India",domain:"Product",salMin:8,salMax:16,size:"Mid-Size",employees:"500+",year:2008,career:"https://www.chef.io/careers/"},
+  {name:"Ansible / Red Hat",domain:"Product",salMin:8,salMax:16,size:"MNC",employees:"3K+",year:2013,career:"https://www.redhat.com/en/jobs"},
+  // ── BFSI / Healthcare / Infra ──
+  {name:"Societe Generale GSC",domain:"Fintech",salMin:5,salMax:12,size:"MNC",employees:"15K+",year:1864,career:"https://careers.societegenerale.com/"},
+  {name:"Deutsche Bank India (DB)",domain:"Fintech",salMin:6,salMax:14,size:"MNC",employees:"10K+",year:1870,career:"https://careers.db.com/"},
+  {name:"JPMorgan Chase India",domain:"Fintech",salMin:8,salMax:18,size:"MNC",employees:"50K+",year:1799,career:"https://careers.jpmorgan.com/"},
+  {name:"Goldman Sachs India",domain:"Fintech",salMin:12,salMax:24,size:"MNC",employees:"10K+",year:1869,career:"https://careers.goldmansachs.com/"},
+  {name:"Morgan Stanley India",domain:"Fintech",salMin:10,salMax:20,size:"MNC",employees:"10K+",year:1935,career:"https://careers.morganstanley.com/"},
+  {name:"Citibank India Tech",domain:"Fintech",salMin:8,salMax:16,size:"MNC",employees:"15K+",year:1812,career:"https://jobs.citi.com/"},
+  {name:"HSBC Technology India",domain:"Fintech",salMin:7,salMax:15,size:"MNC",employees:"25K+",year:1865,career:"https://www.hsbc.com/careers"},
+  {name:"Barclays India",domain:"Fintech",salMin:7,salMax:15,size:"MNC",employees:"10K+",year:1690,career:"https://home.barclays/careers/"},
+  {name:"UBS India",domain:"Fintech",salMin:8,salMax:16,size:"MNC",employees:"8K+",year:1862,career:"https://www.ubs.com/global/en/careers.html"},
+  {name:"BNY Mellon India",domain:"Fintech",salMin:7,salMax:14,size:"MNC",employees:"15K+",year:1784,career:"https://bnymellon.com/us/en/careers.html"},
+  {name:"State Street India",domain:"Fintech",salMin:7,salMax:14,size:"MNC",employees:"8K+",year:1792,career:"https://careers.statestreet.com/"},
+  {name:"Wells Fargo India",domain:"Fintech",salMin:7,salMax:14,size:"MNC",employees:"20K+",year:1852,career:"https://www.wellsfargo.com/about/careers/"},
+  {name:"American Express India",domain:"Fintech",salMin:7,salMax:15,size:"MNC",employees:"10K+",year:1850,career:"https://jobs.americanexpress.com/"},
+  {name:"Mastercard India",domain:"Fintech",salMin:9,salMax:18,size:"MNC",employees:"3K+",year:1966,career:"https://careers.mastercard.com/"},
+  {name:"Visa India",domain:"Fintech",salMin:10,salMax:20,size:"MNC",employees:"3K+",year:1958,career:"https://careers.visa.com/"},
+  {name:"Western Union India",domain:"Fintech",salMin:6,salMax:13,size:"MNC",employees:"2K+",year:1851,career:"https://careers.westernunion.com/"},
+  {name:"AXA Tech India",domain:"Fintech",salMin:6,salMax:12,size:"MNC",employees:"5K+",year:1816,career:"https://careers.axa.com/"},
+  {name:"Prudential Technology India",domain:"Fintech",salMin:7,salMax:14,size:"MNC",employees:"3K+",year:1848,career:"https://prudential.com/careers/"},
+  // ── More Startups / Growth Stage ──
+  {name:"Locus.sh",domain:"Logistics",salMin:9,salMax:18,size:"Startup",employees:"500+",year:2015,career:"https://locus.sh/careers/"},
+  {name:"Zetwerk",domain:"Ecommerce",salMin:8,salMax:16,size:"Mid-Size",employees:"1K+",year:2018,career:"https://zetwerk.com/careers/"},
+  {name:"Mindful AI",domain:"Healthcare",salMin:9,salMax:18,size:"Startup",employees:"200+",year:2019,career:"https://mindfulai.com/careers"},
+  {name:"SigTuple",domain:"Healthcare",salMin:7,salMax:14,size:"Startup",employees:"200+",year:2015,career:"https://sigtuple.com/careers/"},
+  {name:"Niramai Health Analytix",domain:"Healthcare",salMin:6,salMax:12,size:"Startup",employees:"150+",year:2016,career:"https://niramai.com/careers/"},
+  {name:"Wysa",domain:"Healthcare",salMin:8,salMax:15,size:"Startup",employees:"150+",year:2015,career:"https://wysa.io/careers/"},
+  {name:"Hinge Health India",domain:"Healthcare",salMin:10,salMax:20,size:"Mid-Size",employees:"1K+",year:2014,career:"https://www.hingehealth.com/careers/"},
+  {name:"Medfin",domain:"Healthcare",salMin:6,salMax:12,size:"Startup",employees:"300+",year:2018,career:"https://medfin.in/careers/"},
+  {name:"MediBuddy",domain:"Healthcare",salMin:6,salMax:12,size:"Mid-Size",employees:"1K+",year:2013,career:"https://www.medibuddy.in/careers"},
+  {name:"Innovaccer",domain:"Healthcare",salMin:8,salMax:16,size:"Mid-Size",employees:"1K+",year:2014,career:"https://innovaccer.com/company/careers/"},
+  {name:"Onsurity",domain:"Healthcare",salMin:8,salMax:15,size:"Startup",employees:"300+",year:2020,career:"https://onsurity.com/careers"},
+  {name:"Plum (Plumhq)",domain:"Healthcare",salMin:9,salMax:17,size:"Startup",employees:"300+",year:2019,career:"https://www.plumhq.com/careers"},
+  {name:"Setu (Pine Labs)",domain:"Fintech",salMin:10,salMax:20,size:"Startup",employees:"300+",year:2018,career:"https://setu.co/careers"},
+  {name:"Decentro",domain:"Fintech",salMin:9,salMax:17,size:"Startup",employees:"200+",year:2020,career:"https://decentro.tech/careers/"},
+  {name:"Zeta (Directi)",domain:"Fintech",salMin:12,salMax:22,size:"Mid-Size",employees:"1K+",year:2015,career:"https://zeta.tech/in/careers/"},
+  {name:"Bangalore-based Finbox",domain:"Fintech",salMin:7,salMax:14,size:"Startup",employees:"200+",year:2017,career:"https://finbox.in/careers/"},
+  {name:"Perfios",domain:"Fintech",salMin:7,salMax:14,size:"Mid-Size",employees:"500+",year:2008,career:"https://perfios.com/careers/"},
+  {name:"Bureau (Bureau.id)",domain:"Fintech",salMin:8,salMax:16,size:"Startup",employees:"150+",year:2020,career:"https://bureau.id/careers/"},
+  {name:"Signzy",domain:"Fintech",salMin:7,salMax:14,size:"Startup",employees:"300+",year:2015,career:"https://signzy.com/careers/"},
+  {name:"Syntizen Technologies",domain:"Fintech",salMin:5,salMax:11,size:"Startup",employees:"200+",year:2017,career:"https://syntizen.com/careers"},
+  {name:"IDfy",domain:"Fintech",salMin:7,salMax:14,size:"Startup",employees:"300+",year:2012,career:"https://idfy.com/careers/"},
+  {name:"Hyperverge",domain:"Fintech",salMin:8,salMax:16,size:"Startup",employees:"300+",year:2014,career:"https://hyperverge.co/careers/"},
+  {name:"Truecaller India",domain:"Product",salMin:10,salMax:20,size:"MNC",employees:"500+",year:2009,career:"https://careers.truecaller.com/"},
+  {name:"ClipChat (Clip)",domain:"Product",salMin:8,salMax:15,size:"Startup",employees:"100+",year:2021,career:"https://clipchats.com/careers"},
+  {name:"Glance (InMobi Group)",domain:"Product",salMin:10,salMax:20,size:"Mid-Size",employees:"600+",year:2019,career:"https://www.glance.inmobi.com/careers"},
+  {name:"Dailymotion India",domain:"Product",salMin:7,salMax:14,size:"MNC",employees:"300+",year:2005,career:"https://www.dailymotion.com/jobs"},
+  {name:"Sprinklr India",domain:"Product",salMin:10,salMax:20,size:"MNC",employees:"5K+",year:2009,career:"https://www.sprinklr.com/careers/"},
+  {name:"Darwinbox",domain:"Product",salMin:10,salMax:20,size:"Mid-Size",employees:"800+",year:2015,career:"https://darwinbox.com/careers"},
+  {name:"Leena AI",domain:"Product",salMin:9,salMax:18,size:"Startup",employees:"300+",year:2018,career:"https://leena.ai/careers/"},
+  {name:"Keka HR",domain:"Product",salMin:7,salMax:14,size:"Mid-Size",employees:"500+",year:2015,career:"https://keka.com/careers"},
+  {name:"Zimyo",domain:"Product",salMin:6,salMax:12,size:"Startup",employees:"200+",year:2018,career:"https://zimyo.com/careers/"},
+  {name:"HRMantra",domain:"Product",salMin:5,salMax:10,size:"Startup",employees:"200+",year:2003,career:"https://hrmantra.com/careers"},
+  {name:"Greytip Software",domain:"Product",salMin:5,salMax:10,size:"Mid-Size",employees:"400+",year:1994,career:"https://www.greytip.com/careers/"},
+  {name:"Spine Technologies",domain:"Product",salMin:4,salMax:8,size:"Mid-Size",employees:"300+",year:2001,career:"https://spinehr.com/careers"},
+  {name:"Chargebee",domain:"Product",salMin:10,salMax:20,size:"Mid-Size",employees:"1K+",year:2011,career:"https://www.chargebee.com/careers/"},
+  {name:"Paddle.com India",domain:"Product",salMin:8,salMax:16,size:"Mid-Size",employees:"500+",year:2012,career:"https://paddle.com/careers/"},
+  {name:"Shopify India",domain:"Product",salMin:12,salMax:22,size:"MNC",employees:"10K+",year:2004,career:"https://www.shopify.com/careers"},
+  {name:"Magento (Adobe)",domain:"Product",salMin:9,salMax:18,size:"MNC",employees:"2K+",year:2007,career:"https://www.adobe.com/careers.html"},
+  {name:"Clevertap",domain:"Product",salMin:10,salMax:20,size:"Mid-Size",employees:"600+",year:2013,career:"https://clevertap.com/careers/"},
+  {name:"Lemnisk",domain:"Product",salMin:7,salMax:14,size:"Startup",employees:"200+",year:2013,career:"https://lemnisk.co/careers/"},
+  {name:"Netcore Cloud",domain:"Product",salMin:6,salMax:13,size:"Mid-Size",employees:"1K+",year:1997,career:"https://netcorecloud.com/careers/"},
+  {name:"iZooto",domain:"Product",salMin:6,salMax:12,size:"Startup",employees:"100+",year:2016,career:"https://www.izooto.com/careers"},
+  {name:"VWO (Wingify)",domain:"Product",salMin:7,salMax:14,size:"Mid-Size",employees:"300+",year:2010,career:"https://wingify.com/careers"},
+  {name:"Unbxd (Netcore)",domain:"Product",salMin:7,salMax:14,size:"Startup",employees:"200+",year:2012,career:"https://unbxd.com/careers/"},
+  {name:"MindTickle",domain:"Product",salMin:10,salMax:20,size:"Mid-Size",employees:"800+",year:2011,career:"https://www.mindtickle.com/company/careers/"},
+  {name:"SalesKen",domain:"Product",salMin:8,salMax:16,size:"Startup",employees:"300+",year:2017,career:"https://salesken.ai/careers/"},
+  {name:"LeadSquared",domain:"Product",salMin:7,salMax:14,size:"Mid-Size",employees:"1K+",year:2012,career:"https://www.leadsquared.com/careers/"},
+  {name:"Capillary Technologies",domain:"Product",salMin:7,salMax:14,size:"Mid-Size",employees:"1.5K+",year:2008,career:"https://capillarytech.com/careers/"},
+  {name:"Freo (MoneyTap)",domain:"Fintech",salMin:8,salMax:15,size:"Startup",employees:"400+",year:2016,career:"https://freo.money/careers/"},
+  {name:"EarlySalary",domain:"Fintech",salMin:7,salMax:14,size:"Startup",employees:"400+",year:2015,career:"https://www.earlysalary.com/careers/"},
+  {name:"CashE",domain:"Fintech",salMin:6,salMax:12,size:"Startup",employees:"200+",year:2016,career:"https://cashe.co.in/careers/"},
+  {name:"Faircent",domain:"Fintech",salMin:6,salMax:12,size:"Startup",employees:"300+",year:2013,career:"https://faircent.in/careers/"},
+  {name:"i2ifunding",domain:"Fintech",salMin:5,salMax:10,size:"Startup",employees:"200+",year:2015,career:"https://i2ifunding.com/careers/"},
+  {name:"Biz2Credit India",domain:"Fintech",salMin:6,salMax:12,size:"Startup",employees:"400+",year:2007,career:"https://www.biz2credit.com/about-us/careers/"},
+  {name:"Indifi Technologies",domain:"Fintech",salMin:7,salMax:14,size:"Startup",employees:"400+",year:2015,career:"https://www.indifi.com/careers/"},
+  {name:"FlexiLoans",domain:"Fintech",salMin:6,salMax:12,size:"Startup",employees:"300+",year:2016,career:"https://flexiloans.com/careers"},
+  {name:"NeoGrowth Credit",domain:"Fintech",salMin:5,salMax:10,size:"Mid-Size",employees:"600+",year:2011,career:"https://www.neogrowth.in/career"},
+  {name:"ZestMoney",domain:"Fintech",salMin:7,salMax:14,size:"Mid-Size",employees:"700+",year:2015,career:"https://www.zestmoney.in/careers"},
+  {name:"Kissht",domain:"Fintech",salMin:6,salMax:12,size:"Startup",employees:"300+",year:2015,career:"https://kissht.com/careers/"},
+  {name:"Rupeek",domain:"Fintech",salMin:7,salMax:14,size:"Mid-Size",employees:"800+",year:2015,career:"https://rupeek.com/careers/"},
+  // ── More Mid / Large IT ──
+  {name:"GAVS Technologies",domain:"Service",salMin:4,salMax:9,size:"Mid-Size",employees:"4K+",year:2004,career:"https://www.gavs.com/careers/"},
+  {name:"Aricent (Altran)",domain:"Service",salMin:5,salMax:11,size:"Large",employees:"12K+",year:1981,career:"https://careers.capgemini.com/"},
+  {name:"UST Global",domain:"Service",salMin:4,salMax:9,size:"Large",employees:"26K+",year:1999,career:"https://www.ust.com/careers"},
+  {name:"CSS Corp",domain:"Service",salMin:4,salMax:8,size:"Mid-Size",employees:"8K+",year:2000,career:"https://csscorp.com/careers/"},
+  {name:"Cerner Healthcare India",domain:"Healthcare",salMin:5,salMax:12,size:"MNC",employees:"8K+",year:1979,career:"https://jobs.cerner.com/"},
+  {name:"Experian India",domain:"Fintech",salMin:6,salMax:13,size:"MNC",employees:"5K+",year:1996,career:"https://www.experian.com/careers"},
+  {name:"IQVIA India",domain:"Healthcare",salMin:5,salMax:11,size:"MNC",employees:"80K+",year:2016,career:"https://jobs.iqvia.com/"},
+  {name:"Syntel (Atos)",domain:"Service",salMin:4,salMax:9,size:"Large",employees:"30K+",year:1980,career:"https://atos.net/en/careers"},
+  {name:"iGate (Capgemini)",domain:"Service",salMin:4,salMax:8,size:"Large",employees:"15K+",year:1986,career:"https://www.capgemini.com/in-en/careers/"},
+  {name:"Patni Computer Systems",domain:"Service",salMin:4,salMax:8,size:"Large",employees:"15K+",year:1972,career:"https://careers.dxc.com/"},
+  {name:"Geometric (HCL)",domain:"Service",salMin:4,salMax:9,size:"Large",employees:"8K+",year:1994,career:"https://www.hcltech.com/careers"},
+  {name:"Infosonics",domain:"Product",salMin:4,salMax:9,size:"Mid-Size",employees:"500+",year:1994,career:"https://www.infosonics.com/careers"},
+  {name:"Rahi Systems",domain:"Service",salMin:4,salMax:9,size:"Mid-Size",employees:"700+",year:2006,career:"https://rahisystems.com/company/careers/"},
+  {name:"QASource",domain:"Service",salMin:4,salMax:8,size:"Mid-Size",employees:"800+",year:2002,career:"https://qasource.com/careers/"},
+  {name:"ITC Infotech",domain:"Service",salMin:4,salMax:9,size:"Large",employees:"10K+",year:2000,career:"https://www.itcinfotech.com/careers/"},
+  {name:"Tata Consultancy Services (TCS)",domain:"Service",salMin:3.3,salMax:7,size:"MNC",employees:"614K+",year:1968,career:"https://www.tcs.com/careers"},
+  {name:"Ness Digital Engineering",domain:"Service",salMin:5,salMax:11,size:"Mid-Size",employees:"5K+",year:1999,career:"https://www.nessdigitalengineering.com/careers/"},
+  {name:"Softura",domain:"Service",salMin:4,salMax:9,size:"Mid-Size",employees:"600+",year:1997,career:"https://www.softura.com/careers/"},
+  {name:"Bengaluru R&D (Robert Bosch)",domain:"Product",salMin:5,salMax:12,size:"MNC",employees:"10K+",year:2000,career:"https://www.bosch.in/careers/"},
+  {name:"Microland",domain:"Service",salMin:4,salMax:9,size:"Large",employees:"4.5K+",year:1989,career:"https://www.microland.com/careers/"},
+  {name:"Infosys BPM",domain:"Service",salMin:3.5,salMax:7,size:"Large",employees:"45K+",year:2002,career:"https://www.infosysbpm.com/careers/"},
+  {name:"Wipro BPS",domain:"Service",salMin:3.5,salMax:7,size:"Large",employees:"30K+",year:2002,career:"https://careers.wipro.com/"},
+  {name:"Mphasis BFL",domain:"Fintech",salMin:4,salMax:9,size:"Large",employees:"20K+",year:2000,career:"https://careers.mphasis.com/"},
+  {name:"IBS Group India",domain:"Service",salMin:4,salMax:8,size:"Mid-Size",employees:"1K+",year:2007,career:"https://ibsgroup.com/careers"},
+  {name:"Optimum Solutions",domain:"Service",salMin:4,salMax:8,size:"Mid-Size",employees:"700+",year:2000,career:"https://www.optimum.com.sg/careers"},
+  {name:"Impetus Technologies",domain:"Service",salMin:5,salMax:11,size:"Mid-Size",employees:"1.5K+",year:1998,career:"https://www.impetus.com/careers/"},
+  {name:"IDeaS Revenue Solutions",domain:"Product",salMin:6,salMax:13,size:"Mid-Size",employees:"1K+",year:1989,career:"https://ideas.com/company/careers/"},
+  {name:"Trigent Software",domain:"Service",salMin:4,salMax:8,size:"Mid-Size",employees:"700+",year:1995,career:"https://www.trigent.com/careers/"},
+  {name:"Subex",domain:"Product",salMin:4,salMax:9,size:"Mid-Size",employees:"1.5K+",year:1994,career:"https://www.subex.com/careers/"},
+  {name:"Xoriant Solutions",domain:"Service",salMin:4,salMax:9,size:"Mid-Size",employees:"2K+",year:1993,career:"https://www.xoriant.com/careers"},
+  {name:"Searce",domain:"Consulting",salMin:6,salMax:13,size:"Mid-Size",employees:"1.5K+",year:2004,career:"https://searce.com/careers/"},
+  {name:"Opstree Solutions",domain:"Service",salMin:5,salMax:11,size:"Startup",employees:"400+",year:2015,career:"https://opstree.com/careers"},
+  {name:"Sigmoid Analytics",domain:"Consulting",salMin:7,salMax:14,size:"Mid-Size",employees:"600+",year:2013,career:"https://www.sigmoid.com/careers/"},
+  {name:"Quantiphi Analytics",domain:"Consulting",salMin:7,salMax:14,size:"Mid-Size",employees:"2K+",year:2013,career:"https://quantiphi.com/careers/"},
+  {name:"DataGlove",domain:"Consulting",salMin:5,salMax:10,size:"Startup",employees:"200+",year:2016,career:"https://dataglove.in/careers"},
+  {name:"Xtreme1 AI",domain:"Product",salMin:7,salMax:14,size:"Startup",employees:"150+",year:2018,career:"https://xtreme1.io/careers"},
+  {name:"Scale AI India",domain:"Product",salMin:10,salMax:20,size:"MNC",employees:"1K+",year:2016,career:"https://scale.com/careers"},
+  {name:"Labelbox India",domain:"Product",salMin:9,salMax:18,size:"Mid-Size",employees:"200+",year:2018,career:"https://labelbox.com/company/careers/"},
+  {name:"H2O.ai India",domain:"Product",salMin:9,salMax:18,size:"Mid-Size",employees:"500+",year:2012,career:"https://h2o.ai/careers/"},
+  {name:"DataRobot India",domain:"Product",salMin:9,salMax:18,size:"MNC",employees:"1K+",year:2012,career:"https://www.datarobot.com/careers/"},
+  {name:"Veritaas Technologies",domain:"Service",salMin:4,salMax:8,size:"Startup",employees:"300+",year:2014,career:"https://veritaas.com/careers"},
+  {name:"Qentelli",domain:"Service",salMin:4,salMax:8,size:"Mid-Size",employees:"500+",year:2010,career:"https://www.qentelli.com/careers"},
+  {name:"Aspire Systems",domain:"Service",salMin:4,salMax:9,size:"Mid-Size",employees:"3K+",year:1996,career:"https://www.aspiresys.com/careers"},
+  {name:"SLK Software",domain:"Service",salMin:4,salMax:9,size:"Mid-Size",employees:"4K+",year:2000,career:"https://slksoftware.com/careers/"},
+  {name:"ITC Infotech (full stack)",domain:"Service",salMin:4,salMax:9,size:"Large",employees:"10K+",year:2000,career:"https://www.itcinfotech.com/careers/"},
+  {name:"NEC Technologies India",domain:"Service",salMin:5,salMax:11,size:"MNC",employees:"5K+",year:1899,career:"https://careers.nec.com/"},
+  {name:"Fujitsu India",domain:"Service",salMin:5,salMax:11,size:"MNC",employees:"10K+",year:1935,career:"https://www.fujitsu.com/global/about/work/"},
+  {name:"NTT Data India",domain:"Service",salMin:4,salMax:10,size:"MNC",employees:"30K+",year:1988,career:"https://www.nttdata.com/global/en/career"},
+  {name:"CGI Group India",domain:"Service",salMin:4,salMax:10,size:"MNC",employees:"90K+",year:1976,career:"https://www.cgi.com/en/careers"},
+  {name:"Stefanini India",domain:"Service",salMin:4,salMax:9,size:"MNC",employees:"30K+",year:1987,career:"https://careers.stefanini.com/"},
+  {name:"Softchoice India",domain:"Service",salMin:5,salMax:11,size:"Mid-Size",employees:"2K+",year:1989,career:"https://jobs.softchoice.com/"},
+  {name:"CDK Global India",domain:"Product",salMin:6,salMax:13,size:"MNC",employees:"9K+",year:2014,career:"https://careers.cdkglobal.com/"},
+  {name:"Trimble India",domain:"Product",salMin:6,salMax:13,size:"MNC",employees:"2K+",year:1978,career:"https://careers.trimble.com/"},
+  {name:"OpenText India",domain:"Product",salMin:6,salMax:13,size:"MNC",employees:"14K+",year:1991,career:"https://careers.opentext.com/"},
+  {name:"Micro Focus India",domain:"Product",salMin:6,salMax:12,size:"MNC",employees:"12K+",year:1976,career:"https://www.microfocus.com/en-us/about/careers"},
+  {name:"NICE Systems India",domain:"Product",salMin:7,salMax:14,size:"MNC",employees:"7K+",year:1986,career:"https://www.nice.com/nice-careers"},
+  {name:"Amdocs India",domain:"Product",salMin:6,salMax:13,size:"MNC",employees:"25K+",year:1982,career:"https://www.amdocs.com/about/careers"},
+  {name:"Verint Systems India",domain:"Product",salMin:7,salMax:14,size:"MNC",employees:"4K+",year:2002,career:"https://careers.verint.com/"},
+  {name:"EPAM Systems India",domain:"Service",salMin:5,salMax:12,size:"MNC",employees:"50K+",year:1993,career:"https://www.epam.com/careers"},
+  {name:"Infor India",domain:"Product",salMin:6,salMax:13,size:"MNC",employees:"17K+",year:2002,career:"https://infor.com/careers/"},
+  {name:"IFS India",domain:"Product",salMin:6,salMax:12,size:"MNC",employees:"6K+",year:1983,career:"https://careers.ifs.com/"},
+  {name:"Ramco Systems",domain:"Product",salMin:5,salMax:11,size:"Mid-Size",employees:"2.5K+",year:1992,career:"https://ramco.com/careers/"},
+  {name:"Kana Communications India",domain:"Product",salMin:5,salMax:10,size:"Mid-Size",employees:"1K+",year:1996,career:"https://www.verint.com/"},
+  {name:"Pitney Bowes India",domain:"Product",salMin:6,salMax:12,size:"MNC",employees:"12K+",year:1920,career:"https://pbi.taleo.net/careersection/"},
+  {name:"RR Donnelley India",domain:"Service",salMin:4,salMax:9,size:"MNC",employees:"30K+",year:1864,career:"https://rrd.com/careers"},
+  {name:"Concentrix India",domain:"Service",salMin:3.5,salMax:7,size:"MNC",employees:"300K+",year:2006,career:"https://jobs.concentrix.com/"},
+  {name:"Teleperformance India",domain:"Service",salMin:3.5,salMax:7,size:"MNC",employees:"380K+",year:1978,career:"https://careers.teleperformance.com/"},
+  {name:"Conduent India",domain:"Service",salMin:3.8,salMax:7.5,size:"MNC",employees:"67K+",year:2017,career:"https://careers.conduent.com/"},
+  {name:"TTEC India",domain:"Service",salMin:3.8,salMax:7.5,size:"MNC",employees:"50K+",year:1982,career:"https://www.ttec.com/careers"},
+  {name:"Sutherland Global India",domain:"Service",salMin:3.5,salMax:7,size:"MNC",employees:"38K+",year:1986,career:"https://www.sutherlandglobal.com/careers/"},
+  {name:"iEnergizer",domain:"Service",salMin:3.5,salMax:7,size:"Large",employees:"10K+",year:2000,career:"https://www.ienergizer.com/careers"},
+  {name:"Firstsource Solutions",domain:"Service",salMin:3.5,salMax:7,size:"Large",employees:"28K+",year:2001,career:"https://www.firstsource.com/careers/"},
+  {name:"Hinduja Global Solutions",domain:"Service",salMin:3.5,salMax:7,size:"Large",employees:"35K+",year:1993,career:"https://hgsip.com/careers.html"},
+  {name:"Startek India",domain:"Service",salMin:3.5,salMax:6.5,size:"Large",employees:"40K+",year:1987,career:"https://www.startek.com/careers/"},
+  // ── SaaS / B2B ──
+  {name:"Innoviti Payment Solutions",domain:"Fintech",salMin:6,salMax:12,size:"Mid-Size",employees:"800+",year:2002,career:"https://innoviti.com/careers/"},
+  {name:"Zaggle Prepaid",domain:"Fintech",salMin:6,salMax:12,size:"Mid-Size",employees:"500+",year:2011,career:"https://zaggle.in/careers/"},
+  {name:"EbixExchange India",domain:"Fintech",salMin:5,salMax:10,size:"Large",employees:"5K+",year:1976,career:"https://www.ebix.com/careers"},
+  {name:"Tata Pay (Tata Digital)",domain:"Fintech",salMin:7,salMax:15,size:"Large",employees:"2K+",year:2021,career:"https://tata.com/careers"},
+  {name:"Eko India Financial",domain:"Fintech",salMin:5,salMax:10,size:"Mid-Size",employees:"500+",year:2008,career:"https://eko.co.in/careers/"},
+  {name:"Atom Technologies",domain:"Fintech",salMin:5,salMax:10,size:"Mid-Size",employees:"600+",year:2006,career:"https://atomtech.in/careers/"},
+  {name:"CCAvenue (Infibeam)",domain:"Fintech",salMin:5,salMax:10,size:"Mid-Size",employees:"1K+",year:2001,career:"https://www.ccavenue.com/about_career.jsp"},
+  {name:"Paytm Payments Bank",domain:"Fintech",salMin:6,salMax:13,size:"Large",employees:"3K+",year:2017,career:"https://paytm.com/careers/"},
+  {name:"Fino Payments Bank",domain:"Fintech",salMin:5,salMax:10,size:"Mid-Size",employees:"3K+",year:2006,career:"https://www.finobank.com/careers/"},
+  {name:"Airtel Payments Bank",domain:"Fintech",salMin:5,salMax:10,size:"Large",employees:"2K+",year:2017,career:"https://www.airtel.in/airtel-payments-bank/careers/"},
+  {name:"Jio Payments Bank",domain:"Fintech",salMin:5,salMax:10,size:"Large",employees:"2K+",year:2018,career:"https://jio.com/careers"},
+  {name:"India Post Payments Bank (Tech)",domain:"Fintech",salMin:5,salMax:9,size:"Large",employees:"2K+",year:2018,career:"https://ippbonline.com/web/ippb/careers"},
+  {name:"Niyogin Fintech",domain:"Fintech",salMin:6,salMax:12,size:"Startup",employees:"300+",year:2016,career:"https://niyogin.com/careers"},
+  {name:"Paytail",domain:"Fintech",salMin:6,salMax:12,size:"Startup",employees:"200+",year:2019,career:"https://paytail.com/careers/"},
+  {name:"Simpl",domain:"Fintech",salMin:8,salMax:15,size:"Startup",employees:"400+",year:2015,career:"https://getsimpl.com/careers/"},
+  {name:"LazyPay (PayU)",domain:"Fintech",salMin:8,salMax:15,size:"Mid-Size",employees:"500+",year:2017,career:"https://lazypay.in/careers/"},
+  {name:"FPL Technologies (OneCard)",domain:"Fintech",salMin:10,salMax:20,size:"Mid-Size",employees:"800+",year:2019,career:"https://getonecard.app/careers/"},
+  {name:"Kreditbee",domain:"Fintech",salMin:7,salMax:14,size:"Mid-Size",employees:"1K+",year:2018,career:"https://kreditbee.in/careers/"},
+  {name:"MoneyView",domain:"Fintech",salMin:8,salMax:16,size:"Mid-Size",employees:"800+",year:2014,career:"https://moneyview.in/careers"},
+  {name:"Niyo Solutions",domain:"Fintech",salMin:9,salMax:17,size:"Mid-Size",employees:"600+",year:2015,career:"https://goniyo.com/careers/"},
+  {name:"Epifi Technologies",domain:"Fintech",salMin:12,salMax:22,size:"Startup",employees:"500+",year:2020,career:"https://fi.money/careers"},
+  {name:"Jar App",domain:"Fintech",salMin:9,salMax:18,size:"Startup",employees:"300+",year:2021,career:"https://jar.app/careers"},
+  {name:"Goalwise (INDmoney)",domain:"Fintech",salMin:9,salMax:18,size:"Startup",employees:"400+",year:2019,career:"https://indmoney.com/careers"},
+  {name:"Fisdom",domain:"Fintech",salMin:7,salMax:14,size:"Startup",employees:"300+",year:2015,career:"https://fisdom.com/careers/"},
+  {name:"Parag Parikh AMC Tech",domain:"Fintech",salMin:6,salMax:12,size:"Startup",employees:"200+",year:2012,career:"https://ppfas.com/about/careers/"},
+  {name:"Mirae Asset Tech India",domain:"Fintech",salMin:6,salMax:12,size:"Mid-Size",employees:"500+",year:1997,career:"https://miraeasset.co.in/careers"},
+  {name:"SBI Securities Tech",domain:"Fintech",salMin:5,salMax:10,size:"Large",employees:"1K+",year:2004,career:"https://sbisecurities.in/contact/careers/"},
+  {name:"HDFC Securities Tech",domain:"Fintech",salMin:6,salMax:13,size:"Large",employees:"2K+",year:2000,career:"https://www.hdfcsec.com/careers"},
+  {name:"ICICI Securities Tech",domain:"Fintech",salMin:6,salMax:13,size:"Large",employees:"2K+",year:1995,career:"https://www.icicisecurities.com/AboutUs/Careers.aspx"},
+  {name:"Axis Direct Tech",domain:"Fintech",salMin:6,salMax:12,size:"Large",employees:"1K+",year:2009,career:"https://www.axisdirect.in/careers"},
+  {name:"Angel One (Angel Broking)",domain:"Fintech",salMin:6,salMax:14,size:"Large",employees:"3K+",year:1996,career:"https://angelone.in/careers"},
+  {name:"IIFL Securities Tech",domain:"Fintech",salMin:6,salMax:12,size:"Large",employees:"2K+",year:1995,career:"https://www.iifl.com/career"},
+  {name:"Motilal Oswal Tech",domain:"Fintech",salMin:6,salMax:12,size:"Large",employees:"1.5K+",year:1987,career:"https://www.motilaloswal.com/careers"},
+  // ── Aerospace / Defense / Auto Tech ──
+  {name:"Honeywell Aerospace India",domain:"Product",salMin:6,salMax:13,size:"MNC",employees:"7K+",year:1906,career:"https://careers.honeywell.com/"},
+  {name:"GE Aerospace India",domain:"Product",salMin:8,salMax:16,size:"MNC",employees:"10K+",year:1892,career:"https://jobs.gecareers.com/"},
+  {name:"Rolls-Royce India",domain:"Product",salMin:7,salMax:14,size:"MNC",employees:"2K+",year:1906,career:"https://careers.rolls-royce.com/"},
+  {name:"Pratt & Whitney India",domain:"Product",salMin:7,salMax:14,size:"MNC",employees:"2K+",year:1925,career:"https://careers.rtx.com/"},
+  {name:"Safran Engineering India",domain:"Product",salMin:6,salMax:13,size:"MNC",employees:"1K+",year:1905,career:"https://careers.safrangroup.com/"},
+  {name:"Dassault Systèmes India",domain:"Product",salMin:8,salMax:16,size:"MNC",employees:"3K+",year:1981,career:"https://careers.3ds.com/"},
+  {name:"PTC India",domain:"Product",salMin:7,salMax:14,size:"MNC",employees:"2K+",year:1985,career:"https://www.ptc.com/en/careers"},
+  {name:"Altair India",domain:"Product",salMin:6,salMax:13,size:"MNC",employees:"2K+",year:1985,career:"https://altair.com/careers/"},
+  {name:"Mathworks India (MATLAB)",domain:"Product",salMin:8,salMax:16,size:"MNC",employees:"1K+",year:1984,career:"https://www.mathworks.com/company/jobs/"},
+  {name:"ANSYS India",domain:"Product",salMin:7,salMax:15,size:"MNC",employees:"3K+",year:1970,career:"https://www.ansys.com/about-ansys/careers"},
+  {name:"MSC Software India",domain:"Product",salMin:6,salMax:13,size:"MNC",employees:"1K+",year:1963,career:"https://www.mscsoftware.com/company/careers"},
+  {name:"Siemens PLM India",domain:"Product",salMin:7,salMax:14,size:"MNC",employees:"5K+",year:1963,career:"https://jobs.siemens.com/"},
+  {name:"Mahindra Electric Tech",domain:"Product",salMin:6,salMax:13,size:"Large",employees:"3K+",year:2010,career:"https://mahindra.com/careers"},
+  {name:"TVS Motor Tech",domain:"Product",salMin:5,salMax:11,size:"Large",employees:"5K+",year:1978,career:"https://tvsmotor.com/careers"},
+  {name:"Bajaj Auto Tech",domain:"Product",salMin:5,salMax:11,size:"Large",employees:"10K+",year:1945,career:"https://www.bajajfinserv.in/about-bajaj-auto/careers"},
+  {name:"Hero MotoCorp Tech",domain:"Product",salMin:5,salMax:10,size:"Large",employees:"10K+",year:1984,career:"https://www.heromotocorp.com/en-in/careers.html"},
+
+  // ── GCC / Captive Centers ──
+  {name:"Target India (GCC)",domain:"Ecommerce",salMin:10,salMax:20,size:"Large",employees:"4K+",year:2005,career:"https://india.target.com/careers/"},
+  {name:"Walmart Global Tech India",domain:"Ecommerce",salMin:12,salMax:22,size:"MNC",employees:"8K+",year:2011,career:"https://careers.walmart.com/"},
+  {name:"GAP Inc India",domain:"Ecommerce",salMin:8,salMax:16,size:"MNC",employees:"3K+",year:2015,career:"https://www.gapinc.com/en-us/articles/2016/01/gap-inc-careers"},
+  {name:"Nike India Tech",domain:"Product",salMin:10,salMax:20,size:"MNC",employees:"2K+",year:2015,career:"https://jobs.nike.com/"},
+  {name:"Lowe's India",domain:"Ecommerce",salMin:10,salMax:20,size:"MNC",employees:"4K+",year:2014,career:"https://corporate.lowes.com/our-company/careers"},
+  {name:"Home Depot India (GCC)",domain:"Ecommerce",salMin:9,salMax:18,size:"MNC",employees:"2K+",year:2018,career:"https://careers.homedepot.com/"},
+  {name:"Tesco Bengaluru",domain:"Ecommerce",salMin:8,salMax:16,size:"MNC",employees:"3K+",year:2004,career:"https://www.tesco.com/careers/"},
+  {name:"Marks & Spencer India Tech",domain:"Ecommerce",salMin:7,salMax:14,size:"MNC",employees:"1K+",year:2017,career:"https://careers.marksandspencer.com/"},
+  {name:"ASOS India",domain:"Ecommerce",salMin:8,salMax:15,size:"MNC",employees:"500+",year:2019,career:"https://www.asos.com/careers/"},
+  {name:"Booking Holdings India",domain:"Ecommerce",salMin:10,salMax:20,size:"MNC",employees:"2K+",year:2016,career:"https://careers.bookingholdings.com/"},
+  {name:"Expedia Group India",domain:"Ecommerce",salMin:10,salMax:20,size:"MNC",employees:"2K+",year:2015,career:"https://careers.expediagroup.com/"},
+  {name:"Marriott India Tech",domain:"Service",salMin:6,salMax:13,size:"MNC",employees:"1K+",year:2015,career:"https://marriott.taleo.net/careersection/"},
+  {name:"Hilton India Tech",domain:"Service",salMin:6,salMax:13,size:"MNC",employees:"1K+",year:2017,career:"https://jobs.hilton.com/"},
+  {name:"Hyatt India GCC",domain:"Service",salMin:6,salMax:12,size:"MNC",employees:"500+",year:2018,career:"https://careers.hyatt.com/"},
+  {name:"IHG Hotels India",domain:"Service",salMin:6,salMax:12,size:"MNC",employees:"500+",year:2016,career:"https://careers.ihg.com/"},
+
+  // ── Semiconductor / Hardware ──
+  {name:"Nvidia India",domain:"Product",salMin:15,salMax:30,size:"MNC",employees:"5K+",year:1993,career:"https://nvidia.com/en-us/about-nvidia/careers/"},
+  {name:"AMD India",domain:"Product",salMin:12,salMax:24,size:"MNC",employees:"5K+",year:1969,career:"https://jobs.amd.com/"},
+  {name:"Broadcom India",domain:"Product",salMin:12,salMax:24,size:"MNC",employees:"3K+",year:1991,career:"https://careers.broadcom.com/"},
+  {name:"Marvell India",domain:"Product",salMin:12,salMax:22,size:"MNC",employees:"3K+",year:1997,career:"https://jobs.marvell.com/"},
+  {name:"Micron Technology India",domain:"Product",salMin:10,salMax:20,size:"MNC",employees:"3K+",year:1978,career:"https://micron.com/careers/"},
+  {name:"Western Digital India",domain:"Product",salMin:9,salMax:18,size:"MNC",employees:"3K+",year:1970,career:"https://jobs.westerndigital.com/"},
+  {name:"Seagate India",domain:"Product",salMin:9,salMax:18,size:"MNC",employees:"2K+",year:1978,career:"https://seagate.com/company/careers/"},
+  {name:"NXP Semiconductors India",domain:"Product",salMin:10,salMax:20,size:"MNC",employees:"3K+",year:1953,career:"https://nxp.com/careers"},
+  {name:"Infineon Technologies India",domain:"Product",salMin:9,salMax:18,size:"MNC",employees:"2K+",year:1999,career:"https://infineon.com/careers"},
+  {name:"STMicroelectronics India",domain:"Product",salMin:8,salMax:16,size:"MNC",employees:"2K+",year:1987,career:"https://st.com/content/st_com/en/about/careers.html"},
+  {name:"Renesas Electronics India",domain:"Product",salMin:9,salMax:18,size:"MNC",employees:"2K+",year:2002,career:"https://renesas.com/careers"},
+  {name:"Analog Devices India",domain:"Product",salMin:10,salMax:20,size:"MNC",employees:"2K+",year:1965,career:"https://analogdevices.com/careers"},
+  {name:"Microchip Technology India",domain:"Product",salMin:8,salMax:16,size:"MNC",employees:"1K+",year:1989,career:"https://microchip.com/careers"},
+  {name:"ON Semiconductor India",domain:"Product",salMin:8,salMax:16,size:"MNC",employees:"2K+",year:1999,career:"https://onsemi.com/careers"},
+  {name:"Silicon Laboratories India",domain:"Product",salMin:10,salMax:20,size:"MNC",employees:"1K+",year:1996,career:"https://silabs.com/careers"},
+  {name:"Lattice Semiconductor India",domain:"Product",salMin:9,salMax:18,size:"MNC",employees:"500+",year:1983,career:"https://latticesemi.com/careers"},
+  {name:"Xilinx (AMD) India",domain:"Product",salMin:12,salMax:22,size:"MNC",employees:"3K+",year:1984,career:"https://jobs.amd.com/"},
+  {name:"MediaTek India",domain:"Product",salMin:12,salMax:22,size:"MNC",employees:"2K+",year:1997,career:"https://mediatek.com/careers/"},
+  {name:"Synopsys India",domain:"Product",salMin:10,salMax:22,size:"MNC",employees:"5K+",year:1986,career:"https://synopsys.com/company/synopsys-careers.html"},
+  {name:"Cadence Design Systems India",domain:"Product",salMin:10,salMax:22,size:"MNC",employees:"5K+",year:1988,career:"https://cadence.com/en_US/home/company/careers.html"},
+  {name:"Mentor Graphics (Siemens EDA)",domain:"Product",salMin:9,salMax:18,size:"MNC",employees:"2K+",year:1984,career:"https://jobs.siemens.com/"},
+  {name:"Arm India",domain:"Product",salMin:12,salMax:24,size:"MNC",employees:"2K+",year:1990,career:"https://arm.com/company/careers"},
+  {name:"VLSI Solution India",domain:"Product",salMin:8,salMax:16,size:"Mid-Size",employees:"500+",year:2015,career:"https://vlsi.fi/careers/"},
+  {name:"eInfochips (Arrow Electronics)",domain:"Product",salMin:6,salMax:14,size:"Large",employees:"4K+",year:1994,career:"https://www.einfochips.com/careers/"},
+  {name:"Sanmina India",domain:"Service",salMin:5,salMax:11,size:"MNC",employees:"2K+",year:1980,career:"https://sanmina.com/careers/"},
+  {name:"Jabil India",domain:"Service",salMin:5,salMax:11,size:"MNC",employees:"3K+",year:1966,career:"https://jabil.com/careers/"},
+
+  // ── Telecom / Networking ──
+  {name:"Ericsson India",domain:"Product",salMin:8,salMax:16,size:"MNC",employees:"20K+",year:1876,career:"https://jobs.ericsson.com/"},
+  {name:"Nokia India",domain:"Product",salMin:7,salMax:15,size:"MNC",employees:"8K+",year:1865,career:"https://careers.nokia.com/"},
+  {name:"Motorola Solutions India",domain:"Product",salMin:8,salMax:16,size:"MNC",employees:"3K+",year:1928,career:"https://motorolasolutions.com/careers"},
+  {name:"CommScope India",domain:"Product",salMin:7,salMax:14,size:"MNC",employees:"2K+",year:1976,career:"https://commscope.com/careers/"},
+  {name:"Ciena India",domain:"Product",salMin:9,salMax:18,size:"MNC",employees:"1K+",year:1992,career:"https://ciena.com/careers/"},
+  {name:"Ribbon Communications India",domain:"Product",salMin:7,salMax:14,size:"MNC",employees:"1K+",year:1999,career:"https://ribbon.com/company/careers/"},
+  {name:"Radisys India",domain:"Product",salMin:7,salMax:14,size:"MNC",employees:"2K+",year:1987,career:"https://radisys.com/careers/"},
+  {name:"Mavenir India",domain:"Product",salMin:8,salMax:16,size:"MNC",employees:"3K+",year:2005,career:"https://mavenir.com/company/careers/"},
+  {name:"Reliance Jio Tech",domain:"Product",salMin:7,salMax:15,size:"MNC",employees:"10K+",year:2016,career:"https://careers.jio.com/"},
+  {name:"Airtel India Tech",domain:"Product",salMin:7,salMax:14,size:"MNC",employees:"5K+",year:1995,career:"https://airtel.in/careers/"},
+  {name:"Vodafone Idea Tech",domain:"Service",salMin:6,salMax:12,size:"MNC",employees:"5K+",year:1994,career:"https://careers.vodafone.in/"},
+  {name:"BSNL Tech Division",domain:"Service",salMin:4,salMax:9,size:"Large",employees:"100K+",year:2000,career:"https://portal2.bsnl.in/myportal/recruitement.do"},
+  {name:"ACT Fibernet Tech",domain:"Service",salMin:5,salMax:10,size:"Mid-Size",employees:"2K+",year:2000,career:"https://actcorp.in/careers"},
+  {name:"Tikona Digital",domain:"Service",salMin:4,salMax:9,size:"Mid-Size",employees:"1K+",year:2008,career:"https://tikona.in/careers/"},
+  {name:"Excitel Broadband",domain:"Service",salMin:4,salMax:9,size:"Startup",employees:"500+",year:2015,career:"https://excitel.com/careers/"},
+
+  // ── PropTech / Real Estate ──
+  {name:"NoBroker",domain:"Startup",salMin:8,salMax:16,size:"Mid-Size",employees:"3K+",year:2014,career:"https://nobroker.in/careers"},
+  {name:"Housing.com (PropTiger)",domain:"Product",salMin:7,salMax:15,size:"Large",employees:"2K+",year:2012,career:"https://housing.com/careers/"},
+  {name:"MagicBricks",domain:"Product",salMin:6,salMax:13,size:"Mid-Size",employees:"1.5K+",year:2006,career:"https://magicbricks.com/careers"},
+  {name:"99acres (Info Edge)",domain:"Product",salMin:6,salMax:13,size:"Large",employees:"5K+",year:2005,career:"https://info.edgecareers.in/"},
+  {name:"CommonFloor",domain:"Product",salMin:6,salMax:12,size:"Mid-Size",employees:"500+",year:2007,career:"https://www.commonfloor.com/"},
+  {name:"Square Yards",domain:"Product",salMin:6,salMax:13,size:"Mid-Size",employees:"2K+",year:2014,career:"https://squareyards.com/careers"},
+  {name:"Nestaway",domain:"Startup",salMin:6,salMax:12,size:"Mid-Size",employees:"1K+",year:2015,career:"https://nestaway.com/careers/"},
+  {name:"Stanza Living",domain:"Startup",salMin:7,salMax:14,size:"Mid-Size",employees:"1K+",year:2017,career:"https://stanzaliving.com/careers/"},
+  {name:"Zolo Stays",domain:"Startup",salMin:6,salMax:12,size:"Mid-Size",employees:"500+",year:2015,career:"https://zolostays.com/careers/"},
+  {name:"CoLive",domain:"Startup",salMin:5,salMax:10,size:"Startup",employees:"400+",year:2016,career:"https://colive.in/careers/"},
+  {name:"BHIVE Workspace",domain:"Startup",salMin:5,salMax:10,size:"Startup",employees:"300+",year:2014,career:"https://bhiveworkspace.com/careers/"},
+  {name:"IndiQube",domain:"Startup",salMin:5,salMax:10,size:"Mid-Size",employees:"500+",year:2015,career:"https://indiqube.com/careers/"},
+  {name:"WeWork India",domain:"Startup",salMin:7,salMax:14,size:"MNC",employees:"500+",year:2019,career:"https://wework.com/careers"},
+  {name:"Smartworks",domain:"Startup",salMin:5,salMax:10,size:"Startup",employees:"300+",year:2016,career:"https://smartworksoffice.com/careers/"},
+  {name:"Table Space",domain:"Startup",salMin:5,salMax:10,size:"Startup",employees:"300+",year:2017,career:"https://tablespace.in/careers/"},
+  {name:"Anarock Property",domain:"Consulting",salMin:6,salMax:13,size:"Mid-Size",employees:"1K+",year:2017,career:"https://anarock.com/careers"},
+  {name:"Brick Eagle",domain:"Fintech",salMin:5,salMax:10,size:"Startup",employees:"200+",year:2017,career:"https://brickeagle.com/careers"},
+
+  // ── AgriTech / FoodTech ──
+  {name:"Ninjacart",domain:"Logistics",salMin:9,salMax:18,size:"Mid-Size",employees:"1.5K+",year:2015,career:"https://ninjacart.com/careers/"},
+  {name:"BigBasket",domain:"Ecommerce",salMin:8,salMax:16,size:"Large",employees:"10K+",year:2011,career:"https://bigbasket.com/careers/"},
+  {name:"Blinkit (Grofers)",domain:"Ecommerce",salMin:10,salMax:20,size:"Large",employees:"3K+",year:2013,career:"https://blinkit.com/careers"},
+  {name:"Zepto",domain:"Ecommerce",salMin:10,salMax:22,size:"Startup",employees:"2K+",year:2021,career:"https://zepto.team/careers"},
+  {name:"Country Delight",domain:"Ecommerce",salMin:7,salMax:14,size:"Mid-Size",employees:"2K+",year:2015,career:"https://countrydelight.in/careers"},
+  {name:"Milkbasket",domain:"Ecommerce",salMin:6,salMax:12,size:"Mid-Size",employees:"800+",year:2015,career:"https://milkbasket.com/careers/"},
+  {name:"DeHaat",domain:"Startup",salMin:7,salMax:14,size:"Mid-Size",employees:"2K+",year:2012,career:"https://dehaat.com/careers/"},
+  {name:"Cropin Technology",domain:"Startup",salMin:7,salMax:14,size:"Mid-Size",employees:"500+",year:2010,career:"https://cropin.com/careers/"},
+  {name:"AgriBazaar",domain:"Startup",salMin:5,salMax:10,size:"Startup",employees:"300+",year:2016,career:"https://agribazaar.com/careers"},
+  {name:"BigHaat",domain:"Startup",salMin:5,salMax:10,size:"Startup",employees:"300+",year:2015,career:"https://bighaat.com/careers"},
+  {name:"Gramophone",domain:"Startup",salMin:5,salMax:10,size:"Startup",employees:"400+",year:2016,career:"https://gramophone.in/careers/"},
+  {name:"FreshToHome",domain:"Ecommerce",salMin:7,salMax:14,size:"Mid-Size",employees:"1K+",year:2015,career:"https://freshtohome.com/careers/"},
+  {name:"Licious",domain:"Ecommerce",salMin:8,salMax:16,size:"Mid-Size",employees:"3K+",year:2015,career:"https://licious.in/careers/"},
+  {name:"FarMart",domain:"Startup",salMin:6,salMax:12,size:"Startup",employees:"300+",year:2018,career:"https://farmart.co/careers/"},
+  {name:"Boro (Bijak)",domain:"Startup",salMin:6,salMax:12,size:"Startup",employees:"200+",year:2019,career:"https://bijak.in/careers/"},
+  {name:"Fasal",domain:"Startup",salMin:6,salMax:12,size:"Startup",employees:"200+",year:2018,career:"https://fasal.co/careers/"},
+  {name:"Stellapps",domain:"Startup",salMin:6,salMax:12,size:"Startup",employees:"200+",year:2011,career:"https://stellapps.com/careers/"},
+  {name:"Intello Labs",domain:"Startup",salMin:7,salMax:14,size:"Startup",employees:"150+",year:2016,career:"https://intellolabs.com/careers/"},
+  {name:"Eatigo India",domain:"Ecommerce",salMin:6,salMax:12,size:"Startup",employees:"300+",year:2013,career:"https://eatigo.com/careers"},
+  {name:"EatSure (Rebel Foods)",domain:"Ecommerce",salMin:8,salMax:16,size:"Large",employees:"4K+",year:2011,career:"https://www.rebelfoodsinternational.com/careers/"},
+  {name:"Box8",domain:"Ecommerce",salMin:6,salMax:12,size:"Mid-Size",employees:"2K+",year:2012,career:"https://box8.in/careers/"},
+  {name:"Freshmenu",domain:"Ecommerce",salMin:5,salMax:10,size:"Mid-Size",employees:"800+",year:2014,career:"https://freshmenu.com/careers/"},
+  {name:"Curefoods",domain:"Ecommerce",salMin:7,salMax:14,size:"Mid-Size",employees:"1K+",year:2020,career:"https://curefoods.in/careers/"},
+
+  // ── EdTech (More) ──
+  {name:"BYJU's FutureSchool",domain:"Edtech",salMin:6,salMax:13,size:"Large",employees:"5K+",year:2021,career:"https://byjus.com/jobs/"},
+  {name:"Toppr (BYJU's)",domain:"Edtech",salMin:6,salMax:13,size:"Large",employees:"2K+",year:2013,career:"https://byjus.com/jobs/"},
+  {name:"Embibe",domain:"Edtech",salMin:8,salMax:16,size:"Mid-Size",employees:"1.5K+",year:2012,career:"https://embibe.com/careers/"},
+  {name:"Testbook",domain:"Edtech",salMin:7,salMax:14,size:"Mid-Size",employees:"1K+",year:2014,career:"https://testbook.com/careers"},
+  {name:"Adda247",domain:"Edtech",salMin:6,salMax:12,size:"Mid-Size",employees:"1K+",year:2016,career:"https://adda247.com/careers/"},
+  {name:"Extramarks Education",domain:"Edtech",salMin:5,salMax:11,size:"Mid-Size",employees:"1.5K+",year:2009,career:"https://extramarks.com/careers/"},
+  {name:"Classplus",domain:"Edtech",salMin:8,salMax:16,size:"Mid-Size",employees:"1K+",year:2018,career:"https://classplus.co/careers"},
+  {name:"Teachmint",domain:"Edtech",salMin:9,salMax:18,size:"Startup",employees:"500+",year:2020,career:"https://teachmint.com/careers/"},
+  {name:"PlanetSpark",domain:"Edtech",salMin:6,salMax:12,size:"Mid-Size",employees:"1K+",year:2015,career:"https://planetspark.in/careers/"},
+  {name:"Cuemath",domain:"Edtech",salMin:7,salMax:14,size:"Mid-Size",employees:"500+",year:2013,career:"https://cuemath.com/about/careers/"},
+  {name:"Brainly India",domain:"Edtech",salMin:7,salMax:14,size:"MNC",employees:"300+",year:2009,career:"https://brainly.com/careers"},
+  {name:"Coursera India",domain:"Edtech",salMin:10,salMax:20,size:"MNC",employees:"1K+",year:2012,career:"https://careers.coursera.org/"},
+  {name:"Udemy India",domain:"Edtech",salMin:10,salMax:20,size:"MNC",employees:"1K+",year:2010,career:"https://about.udemy.com/careers/"},
+  {name:"Duolingo India",domain:"Edtech",salMin:10,salMax:20,size:"MNC",employees:"500+",year:2011,career:"https://careers.duolingo.com/"},
+  {name:"NIIT University Tech",domain:"Edtech",salMin:4,salMax:9,size:"Mid-Size",employees:"1K+",year:1981,career:"https://niit.com/en/about-niit/careers"},
+  {name:"iNurture Education",domain:"Edtech",salMin:4,salMax:8,size:"Mid-Size",employees:"800+",year:2010,career:"https://inurture.co.in/careers/"},
+  {name:"Manipal Global Education Tech",domain:"Edtech",salMin:4,salMax:9,size:"Large",employees:"5K+",year:1993,career:"https://manipalglobal.com/careers/"},
+  {name:"Jigsaw Academy",domain:"Edtech",salMin:5,salMax:11,size:"Mid-Size",employees:"500+",year:2011,career:"https://jigsawacademy.com/careers/"},
+  {name:"Imarticus Learning",domain:"Edtech",salMin:5,salMax:10,size:"Mid-Size",employees:"500+",year:2012,career:"https://imarticus.org/careers/"},
+  {name:"GreatLearning",domain:"Edtech",salMin:7,salMax:14,size:"Large",employees:"2K+",year:2013,career:"https://greatlearning.in/careers"},
+
+  // ── Media / Entertainment / OTT ──
+  {name:"Disney+ Hotstar India",domain:"Product",salMin:12,salMax:22,size:"MNC",employees:"2K+",year:2015,career:"https://jobs.disneycareers.com/"},
+  {name:"Netflix India Tech",domain:"Product",salMin:15,salMax:30,size:"MNC",employees:"500+",year:1997,career:"https://jobs.netflix.com/"},
+  {name:"Amazon Prime Video India",domain:"Product",salMin:12,salMax:22,size:"MNC",employees:"1K+",year:2016,career:"https://www.amazon.jobs/"},
+  {name:"Zee5 Tech",domain:"Product",salMin:8,salMax:16,size:"Large",employees:"1K+",year:2018,career:"https://zee5.com/careers"},
+  {name:"Sony LIV Tech",domain:"Product",salMin:8,salMax:16,size:"MNC",employees:"500+",year:2013,career:"https://www.sonyliv.com/"},
+  {name:"Voot (Jio Studios)",domain:"Product",salMin:7,salMax:14,size:"Large",employees:"500+",year:2016,career:"https://careers.jio.com/"},
+  {name:"MX Player (Times Internet)",domain:"Product",salMin:8,salMax:16,size:"Large",employees:"500+",year:2011,career:"https://careers.timesinternet.in/"},
+  {name:"Hungama Digital",domain:"Product",salMin:6,salMax:12,size:"Mid-Size",employees:"800+",year:1999,career:"https://hungama.com/careers/"},
+  {name:"Saavn (JioSaavn)",domain:"Product",salMin:9,salMax:18,size:"Large",employees:"500+",year:2007,career:"https://jiosaavn.com/careers"},
+  {name:"Spotify India",domain:"Product",salMin:12,salMax:22,size:"MNC",employees:"500+",year:2006,career:"https://spotify.com/us/jobs/"},
+  {name:"Times Internet",domain:"Product",salMin:8,salMax:16,size:"Large",employees:"3K+",year:1999,career:"https://careers.timesinternet.in/"},
+  {name:"Zee Entertainment Tech",domain:"Product",salMin:6,salMax:13,size:"Large",employees:"2K+",year:1992,career:"https://zeeentertainment.com/careers"},
+  {name:"Sun TV Network Tech",domain:"Product",salMin:5,salMax:11,size:"Large",employees:"1K+",year:1993,career:"https://sunnxt.com/"},
+  {name:"Balaji Telefilms Tech",domain:"Product",salMin:5,salMax:10,size:"Mid-Size",employees:"500+",year:1994,career:"https://balajitelefilms.com/"},
+  {name:"BookMyShow",domain:"Ecommerce",salMin:8,salMax:16,size:"Large",employees:"2K+",year:1999,career:"https://bookmyshow.com/careers"},
+  {name:"Insider.in",domain:"Ecommerce",salMin:7,salMax:14,size:"Mid-Size",employees:"500+",year:2014,career:"https://insider.in/careers"},
+  {name:"Paytm Insider",domain:"Ecommerce",salMin:7,salMax:14,size:"Large",employees:"800+",year:2015,career:"https://paytm.com/careers/"},
+
+  // ── Travel / Hospitality Tech ──
+  {name:"OYO Technology",domain:"Startup",salMin:8,salMax:16,size:"Large",employees:"12K+",year:2013,career:"https://oyorooms.com/careers/"},
+  {name:"Treebo Hotels",domain:"Startup",salMin:7,salMax:14,size:"Mid-Size",employees:"600+",year:2015,career:"https://treebohotels.com/careers/"},
+  {name:"Zostel",domain:"Startup",salMin:5,salMax:10,size:"Startup",employees:"300+",year:2013,career:"https://zostel.com/careers/"},
+  {name:"FabHotels",domain:"Startup",salMin:6,salMax:12,size:"Mid-Size",employees:"800+",year:2014,career:"https://fabhotels.com/careers/"},
+  {name:"Maplabs (Maplewood)",domain:"Service",salMin:5,salMax:10,size:"Startup",employees:"200+",year:2015,career:"https://maplabs.in/careers"},
+  {name:"RateGain Travel Tech",domain:"Product",salMin:6,salMax:13,size:"Mid-Size",employees:"1.5K+",year:2004,career:"https://rategain.com/careers/"},
+  {name:"IBS Software India",domain:"Service",salMin:5,salMax:12,size:"Large",employees:"4K+",year:1997,career:"https://ibsplc.com/careers/"},
+  {name:"Sabre India",domain:"Product",salMin:7,salMax:14,size:"MNC",employees:"2K+",year:1960,career:"https://sabre.com/careers/"},
+  {name:"Amadeus India",domain:"Product",salMin:8,salMax:16,size:"MNC",employees:"3K+",year:1987,career:"https://amadeus.com/en/careers"},
+  {name:"Travelport India",domain:"Product",salMin:7,salMax:14,size:"MNC",employees:"1K+",year:1971,career:"https://travelport.com/careers"},
+  {name:"Tripoto",domain:"Startup",salMin:5,salMax:10,size:"Startup",employees:"200+",year:2013,career:"https://tripoto.com/careers"},
+  {name:"ixigo",domain:"Ecommerce",salMin:8,salMax:16,size:"Mid-Size",employees:"500+",year:2007,career:"https://ixigo.com/careers"},
+  {name:"Holidify",domain:"Startup",salMin:5,salMax:10,size:"Startup",employees:"150+",year:2014,career:"https://holidify.com/careers/"},
+  {name:"Thrillophilia",domain:"Startup",salMin:5,salMax:10,size:"Startup",employees:"200+",year:2011,career:"https://thrillophilia.com/careers"},
+
+  // ── HealthTech / BioTech ──
+  {name:"Strand Life Sciences",domain:"Healthcare",salMin:7,salMax:14,size:"Mid-Size",employees:"300+",year:2000,career:"https://strandls.com/careers/"},
+  {name:"Biocon Technology",domain:"Healthcare",salMin:5,salMax:12,size:"Large",employees:"12K+",year:1978,career:"https://biocon.com/careers/"},
+  {name:"Narayana Health Tech",domain:"Healthcare",salMin:5,salMax:10,size:"Large",employees:"15K+",year:2000,career:"https://narayanahealth.org/careers/"},
+  {name:"Manipal Health Tech",domain:"Healthcare",salMin:5,salMax:10,size:"Large",employees:"20K+",year:1953,career:"https://manipalhospitals.com/careers/"},
+  {name:"Sakra World Hospital Tech",domain:"Healthcare",salMin:4,salMax:9,size:"Mid-Size",employees:"2K+",year:2012,career:"https://sakraworldhospital.com/careers"},
+  {name:"Fortis Healthcare Tech",domain:"Healthcare",salMin:5,salMax:11,size:"Large",employees:"25K+",year:2001,career:"https://fortishealthcare.com/careers"},
+  {name:"Apollo Hospitals Tech",domain:"Healthcare",salMin:5,salMax:12,size:"Large",employees:"70K+",year:1983,career:"https://apollohospitals.com/careers/"},
+  {name:"Covansys (CSC)",domain:"Healthcare",salMin:5,salMax:11,size:"MNC",employees:"6K+",year:1996,career:"https://csc.com/careers"},
+  {name:"Persistent Health Analytics",domain:"Healthcare",salMin:5,salMax:12,size:"Large",employees:"22K+",year:1990,career:"https://persistent.com/careers/"},
+  {name:"CitiusTech",domain:"Healthcare",salMin:6,salMax:13,size:"Large",employees:"7K+",year:2005,career:"https://citiustech.com/careers/"},
+  {name:"Intelenet Global (Teleperformance)",domain:"Healthcare",salMin:4,salMax:8,size:"Large",employees:"30K+",year:2000,career:"https://teleperformance.com/"},
+  {name:"Doceree",domain:"Healthcare",salMin:7,salMax:14,size:"Startup",employees:"200+",year:2019,career:"https://doceree.com/careers/"},
+  {name:"Tricog Health",domain:"Healthcare",salMin:7,salMax:14,size:"Startup",employees:"200+",year:2015,career:"https://tricog.com/careers/"},
+  {name:"Forus Health",domain:"Healthcare",salMin:6,salMax:12,size:"Startup",employees:"200+",year:2010,career:"https://forushealth.com/careers/"},
+  {name:"Qure.ai",domain:"Healthcare",salMin:9,salMax:18,size:"Startup",employees:"300+",year:2016,career:"https://qure.ai/careers/"},
+  {name:"MedGenome",domain:"Healthcare",salMin:7,salMax:14,size:"Mid-Size",employees:"600+",year:2013,career:"https://medgenome.com/careers/"},
+  {name:"Immuneel Therapeutics",domain:"Healthcare",salMin:6,salMax:12,size:"Startup",employees:"100+",year:2021,career:"https://immuneel.com/careers/"},
+  {name:"Aster DM Healthcare Tech",domain:"Healthcare",salMin:5,salMax:10,size:"Large",employees:"20K+",year:1987,career:"https://asterhospitals.in/careers"},
+  {name:"Medarva Healthcare Tech",domain:"Healthcare",salMin:4,salMax:8,size:"Mid-Size",employees:"1K+",year:2009,career:"https://medarva.com/careers"},
+
+  // ── Cloud / SaaS (More) ──
+  {name:"Postman",domain:"Product",salMin:12,salMax:24,size:"Mid-Size",employees:"500+",year:2014,career:"https://postman.com/jobs/"},
+  {name:"BrowserStack India",domain:"Product",salMin:10,salMax:20,size:"Mid-Size",employees:"1.5K+",year:2011,career:"https://browserstack.com/careers"},
+  {name:"Unthinkable Solutions",domain:"Service",salMin:5,salMax:11,size:"Mid-Size",employees:"500+",year:2013,career:"https://unthinkable.co/careers/"},
+  {name:"Calpine Technology",domain:"Service",salMin:4,salMax:9,size:"Mid-Size",employees:"500+",year:2012,career:"https://calpinetech.com/careers"},
+  {name:"Kovair Software",domain:"Product",salMin:5,salMax:10,size:"Mid-Size",employees:"300+",year:2004,career:"https://kovair.com/careers/"},
+  {name:"Zendesk India",domain:"Product",salMin:10,salMax:20,size:"MNC",employees:"1K+",year:2007,career:"https://zendesk.com/jobs/"},
+  {name:"Freshservice (Freshworks)",domain:"Product",salMin:10,salMax:20,size:"Large",employees:"6K+",year:2010,career:"https://freshworks.com/company/careers/"},
+  {name:"Zoho Desk",domain:"Product",salMin:5,salMax:12,size:"Large",employees:"12K+",year:1996,career:"https://careers.zohocorp.com/"},
+  {name:"HubSpot India",domain:"Product",salMin:10,salMax:20,size:"MNC",employees:"1K+",year:2006,career:"https://hubspot.com/careers"},
+  {name:"Pipedrive India",domain:"Product",salMin:9,salMax:18,size:"MNC",employees:"500+",year:2010,career:"https://pipedrive.com/en/jobs"},
+  {name:"Wingman (Clari)",domain:"Product",salMin:10,salMax:20,size:"Mid-Size",employees:"300+",year:2018,career:"https://clari.com/company/careers/"},
+  {name:"Slintel (6sense)",domain:"Product",salMin:9,salMax:18,size:"Mid-Size",employees:"200+",year:2018,career:"https://6sense.com/company/careers/"},
+  {name:"Whatfix",domain:"Product",salMin:10,salMax:20,size:"Mid-Size",employees:"800+",year:2014,career:"https://whatfix.com/careers/"},
+  {name:"Appsmith",domain:"Product",salMin:10,salMax:20,size:"Startup",employees:"150+",year:2019,career:"https://appsmith.com/careers/"},
+  {name:"Hasura",domain:"Product",salMin:12,salMax:22,size:"Startup",employees:"200+",year:2018,career:"https://hasura.io/careers/"},
+  {name:"Yugabyte India",domain:"Product",salMin:12,salMax:22,size:"Mid-Size",employees:"300+",year:2016,career:"https://yugabyte.com/company/careers/"},
+  {name:"PingCAP India (TiDB)",domain:"Product",salMin:10,salMax:20,size:"Mid-Size",employees:"300+",year:2015,career:"https://pingcap.com/careers/"},
+  {name:"SingleStore India",domain:"Product",salMin:10,salMax:20,size:"Mid-Size",employees:"300+",year:2011,career:"https://singlestore.com/careers/"},
+  {name:"CockroachDB India",domain:"Product",salMin:12,salMax:22,size:"Mid-Size",employees:"500+",year:2015,career:"https://cockroachlabs.com/careers/"},
+  {name:"Couchbase India",domain:"Product",salMin:9,salMax:18,size:"MNC",employees:"1K+",year:2011,career:"https://couchbase.com/company/careers/"},
+  {name:"Redis Labs India",domain:"Product",salMin:10,salMax:20,size:"MNC",employees:"1K+",year:2011,career:"https://redis.com/company/careers/"},
+  {name:"MongoDB India",domain:"Product",salMin:12,salMax:22,size:"MNC",employees:"3K+",year:2007,career:"https://mongodb.com/careers"},
+  {name:"Confluent India",domain:"Product",salMin:12,salMax:22,size:"MNC",employees:"2K+",year:2014,career:"https://confluent.io/careers/"},
+  {name:"Databricks India",domain:"Product",salMin:14,salMax:26,size:"MNC",employees:"3K+",year:2013,career:"https://databricks.com/company/careers"},
+  {name:"Snowflake India",domain:"Product",salMin:14,salMax:26,size:"MNC",employees:"2K+",year:2012,career:"https://snowflake.com/careers/"},
+  {name:"Cloudera India",domain:"Product",salMin:10,salMax:20,size:"MNC",employees:"2K+",year:2008,career:"https://cloudera.com/careers.html"},
+  {name:"Hortonworks (Cloudera)",domain:"Product",salMin:9,salMax:18,size:"MNC",employees:"1K+",year:2011,career:"https://cloudera.com/careers.html"},
+  {name:"MapR Technologies India",domain:"Product",salMin:9,salMax:18,size:"Mid-Size",employees:"500+",year:2009,career:"https://hpe.com/us/en/jobs.html"},
+  {name:"Talend India",domain:"Product",salMin:8,salMax:16,size:"MNC",employees:"1K+",year:2006,career:"https://talend.com/company/careers/"},
+  {name:"Informatica India",domain:"Product",salMin:9,salMax:18,size:"MNC",employees:"5K+",year:1993,career:"https://informatica.com/company/careers.html"},
+  {name:"Matillion India",domain:"Product",salMin:9,salMax:18,size:"Mid-Size",employees:"500+",year:2011,career:"https://matillion.com/careers/"},
+  {name:"Fivetran India",domain:"Product",salMin:12,salMax:22,size:"MNC",employees:"1K+",year:2012,career:"https://fivetran.com/careers"},
+  {name:"dbt Labs India",domain:"Product",salMin:12,salMax:22,size:"Mid-Size",employees:"500+",year:2016,career:"https://getdbt.com/dbt-labs/open-roles/"},
+  {name:"Airbyte India",domain:"Product",salMin:10,salMax:20,size:"Startup",employees:"200+",year:2020,career:"https://airbyte.com/careers"},
+  {name:"Stitch (Talend)",domain:"Product",salMin:9,salMax:18,size:"Mid-Size",employees:"300+",year:2016,career:"https://talend.com/company/careers/"},
+
+  // ── Cybersecurity ──
+  {name:"McAfee India",domain:"Product",salMin:8,salMax:16,size:"MNC",employees:"3K+",year:1987,career:"https://mcafee.com/enterprise/en-us/about/careers.html"},
+  {name:"Symantec (Broadcom) India",domain:"Product",salMin:9,salMax:18,size:"MNC",employees:"3K+",year:1982,career:"https://careers.broadcom.com/"},
+  {name:"Trend Micro India",domain:"Product",salMin:8,salMax:16,size:"MNC",employees:"2K+",year:1988,career:"https://trendmicro.com/en_us/about/careers.html"},
+  {name:"CrowdStrike India",domain:"Product",salMin:12,salMax:22,size:"MNC",employees:"2K+",year:2011,career:"https://crowdstrike.com/careers/"},
+  {name:"SentinelOne India",domain:"Product",salMin:12,salMax:22,size:"MNC",employees:"1K+",year:2013,career:"https://sentinelone.com/jobs/"},
+  {name:"Rapid7 India",domain:"Product",salMin:10,salMax:20,size:"MNC",employees:"2K+",year:2000,career:"https://rapid7.com/careers/"},
+  {name:"Qualys India",domain:"Product",salMin:10,salMax:20,size:"MNC",employees:"2K+",year:1999,career:"https://qualys.com/company/careers/"},
+  {name:"Tenable India",domain:"Product",salMin:10,salMax:20,size:"MNC",employees:"2K+",year:2002,career:"https://tenable.com/careers"},
+  {name:"CyberArk India",domain:"Product",salMin:10,salMax:20,size:"MNC",employees:"2K+",year:1999,career:"https://cyberark.com/careers/"},
+  {name:"BeyondTrust India",domain:"Product",salMin:9,salMax:18,size:"MNC",employees:"1K+",year:1985,career:"https://beyondtrust.com/company/careers/"},
+  {name:"Okta India",domain:"Product",salMin:12,salMax:22,size:"MNC",employees:"2K+",year:2009,career:"https://okta.com/company/careers/"},
+  {name:"SailPoint India",domain:"Product",salMin:10,salMax:20,size:"MNC",employees:"1K+",year:2005,career:"https://sailpoint.com/careers/"},
+  {name:"Saviynt India",domain:"Product",salMin:9,salMax:18,size:"Mid-Size",employees:"1K+",year:2010,career:"https://saviynt.com/about/careers/"},
+  {name:"Barracuda Networks India",domain:"Product",salMin:8,salMax:16,size:"MNC",employees:"1.5K+",year:2003,career:"https://barracuda.com/company/careers"},
+  {name:"Sophos India",domain:"Product",salMin:8,salMax:16,size:"MNC",employees:"2K+",year:1985,career:"https://sophos.com/en-us/company/careers.aspx"},
+  {name:"Darktrace India",domain:"Product",salMin:10,salMax:20,size:"MNC",employees:"1K+",year:2013,career:"https://darktrace.com/careers/"},
+  {name:"Exabeam India",domain:"Product",salMin:10,salMax:20,size:"MNC",employees:"800+",year:2013,career:"https://exabeam.com/company/careers/"},
+  {name:"Securly India",domain:"Product",salMin:8,salMax:16,size:"Startup",employees:"300+",year:2013,career:"https://securly.com/about/careers/"},
+  {name:"InstaSafe Technologies",domain:"Product",salMin:7,salMax:14,size:"Startup",employees:"150+",year:2012,career:"https://instasafe.com/careers/"},
+  {name:"Aujas Networks",domain:"Consulting",salMin:6,salMax:13,size:"Mid-Size",employees:"1.5K+",year:2008,career:"https://aujas.com/careers/"},
+  {name:"SISA Information Security",domain:"Consulting",salMin:6,salMax:12,size:"Mid-Size",employees:"700+",year:2011,career:"https://sisainfosec.com/careers/"},
+  {name:"Lucideus (Safe Security)",domain:"Product",salMin:8,salMax:16,size:"Mid-Size",employees:"400+",year:2012,career:"https://safe.security/careers/"},
+  {name:"TAC Security",domain:"Product",salMin:7,salMax:14,size:"Startup",employees:"300+",year:2013,career:"https://tacsecurity.com/careers/"},
+  {name:"Kratikal Tech",domain:"Service",salMin:5,salMax:11,size:"Startup",employees:"200+",year:2015,career:"https://kratikal.com/careers/"},
+
+  // ── AI / ML / DeepTech ──
+  {name:"Fractal AI (Bangalore)",domain:"Consulting",salMin:8,salMax:18,size:"Mid-Size",employees:"4K+",year:2000,career:"https://fractal.ai/career/"},
+  {name:"Absentia VR",domain:"Startup",salMin:7,salMax:14,size:"Startup",employees:"100+",year:2015,career:"https://absentiaur.com/careers"},
+  {name:"Mad Street Den (Vue.ai)",domain:"Product",salMin:8,salMax:16,size:"Mid-Size",employees:"500+",year:2013,career:"https://vue.ai/careers/"},
+  {name:"Entropik Tech",domain:"Product",salMin:8,salMax:16,size:"Startup",employees:"200+",year:2016,career:"https://entropik.io/careers/"},
+  {name:"Mihup",domain:"Product",salMin:7,salMax:14,size:"Startup",employees:"150+",year:2016,career:"https://mihup.com/careers/"},
+  {name:"Senseforth.AI",domain:"Product",salMin:7,salMax:14,size:"Startup",employees:"200+",year:2017,career:"https://senseforth.ai/careers/"},
+  {name:"Observe.AI",domain:"Product",salMin:10,salMax:20,size:"Mid-Size",employees:"500+",year:2017,career:"https://observe.ai/company/careers/"},
+  {name:"Uniphore",domain:"Product",salMin:9,salMax:18,size:"Large",employees:"1.5K+",year:2008,career:"https://uniphore.com/careers/"},
+  {name:"Sarvam AI",domain:"Product",salMin:10,salMax:20,size:"Startup",employees:"100+",year:2023,career:"https://sarvam.ai/careers"},
+  {name:"Krutrim AI (Ola)",domain:"Product",salMin:12,salMax:24,size:"Startup",employees:"200+",year:2023,career:"https://krutrim.com/careers"},
+  {name:"E42 AI (Entigrity)",domain:"Product",salMin:7,salMax:14,size:"Startup",employees:"200+",year:2016,career:"https://e42.ai/careers/"},
+  {name:"Artivatic.ai",domain:"Healthcare",salMin:7,salMax:14,size:"Startup",employees:"150+",year:2018,career:"https://artivatic.ai/careers"},
+  {name:"Predible Health",domain:"Healthcare",salMin:7,salMax:14,size:"Startup",employees:"100+",year:2017,career:"https://prediblehealth.com/careers/"},
+  {name:"Wadhwani AI",domain:"Startup",salMin:8,salMax:16,size:"Mid-Size",employees:"300+",year:2018,career:"https://wadhwaniai.org/join-us/"},
+  {name:"CropIn Technology",domain:"Startup",salMin:7,salMax:14,size:"Mid-Size",employees:"500+",year:2010,career:"https://cropin.com/careers/"},
+  {name:"BetterPlace Safety",domain:"Startup",salMin:7,salMax:14,size:"Mid-Size",employees:"500+",year:2015,career:"https://betterplace.co.in/careers"},
+  {name:"Niki.ai",domain:"Product",salMin:7,salMax:14,size:"Startup",employees:"200+",year:2015,career:"https://niki.ai/careers/"},
+  {name:"Arya.ai",domain:"Fintech",salMin:8,salMax:16,size:"Startup",employees:"200+",year:2017,career:"https://arya.ai/careers/"},
+  {name:"Kognics",domain:"Product",salMin:6,salMax:12,size:"Startup",employees:"100+",year:2018,career:"https://kognics.com/careers"},
+  {name:"Yellow.ai",domain:"Product",salMin:9,salMax:18,size:"Mid-Size",employees:"1K+",year:2016,career:"https://yellow.ai/careers/"},
+  {name:"Haptik (Jio)",domain:"Product",salMin:9,salMax:18,size:"Mid-Size",employees:"600+",year:2013,career:"https://haptik.ai/careers/"},
+  {name:"Verloop.io",domain:"Product",salMin:8,salMax:16,size:"Startup",employees:"300+",year:2015,career:"https://verloop.io/careers/"},
+  {name:"Kore.ai India",domain:"Product",salMin:9,salMax:18,size:"Mid-Size",employees:"1K+",year:2014,career:"https://kore.ai/company/careers/"},
+  {name:"AgreeYa Solutions",domain:"Service",salMin:5,salMax:11,size:"Mid-Size",employees:"2K+",year:1999,career:"https://agreeya.com/careers/"},
+  {name:"Mu Sigma Bangalore",domain:"Consulting",salMin:4,salMax:9,size:"Large",employees:"5K+",year:2004,career:"https://mu-sigma.com/careers/"},
+
+  // ── Energy / GreenTech ──
+  {name:"Cleantech Solar India",domain:"Startup",salMin:5,salMax:10,size:"Mid-Size",employees:"500+",year:2011,career:"https://cleantechsolar.com/careers/"},
+  {name:"Greenko Group Tech",domain:"Startup",salMin:5,salMax:11,size:"Large",employees:"3K+",year:2004,career:"https://greenkogroup.com/careers/"},
+  {name:"ReNew Power Tech",domain:"Startup",salMin:5,salMax:11,size:"Large",employees:"3K+",year:2011,career:"https://renewpower.in/careers/"},
+  {name:"Avaada Energy Tech",domain:"Startup",salMin:5,salMax:10,size:"Mid-Size",employees:"1K+",year:2017,career:"https://avaada.com/careers/"},
+  {name:"Amplus Energy Tech",domain:"Startup",salMin:5,salMax:10,size:"Mid-Size",employees:"800+",year:2015,career:"https://amplussolar.com/careers/"},
+  {name:"Sterling and Wilson Solar",domain:"Service",salMin:5,salMax:11,size:"Large",employees:"3K+",year:2017,career:"https://sterlingwilson.com/careers/"},
+  {name:"Fourth Partner Energy",domain:"Startup",salMin:5,salMax:10,size:"Mid-Size",employees:"400+",year:2010,career:"https://fourthpartner.co/careers/"},
+  {name:"Oorjan Cleantech",domain:"Startup",salMin:4,salMax:9,size:"Startup",employees:"150+",year:2016,career:"https://oorjan.com/careers"},
+  {name:"Servomax India",domain:"Service",salMin:4,salMax:8,size:"Mid-Size",employees:"1K+",year:1991,career:"https://servomax.in/careers"},
+  {name:"Schneider Electric India",domain:"Product",salMin:6,salMax:13,size:"MNC",employees:"8K+",year:1836,career:"https://se.com/ww/en/about-us/careers/"},
+  {name:"ABB India (Power Grids)",domain:"Service",salMin:5,salMax:11,size:"MNC",employees:"5K+",year:1883,career:"https://careers.abb/"},
+
+  // ── Insurance Tech / NBFC ──
+  {name:"Policyboss.com",domain:"Fintech",salMin:5,salMax:10,size:"Mid-Size",employees:"500+",year:2008,career:"https://policyboss.com/about-us/careers"},
+  {name:"Turtlemint (Renew)",domain:"Fintech",salMin:7,salMax:14,size:"Mid-Size",employees:"1K+",year:2015,career:"https://turtlemint.com/careers/"},
+  {name:"Probus Insurance",domain:"Fintech",salMin:5,salMax:10,size:"Mid-Size",employees:"500+",year:2016,career:"https://probus.in/careers/"},
+  {name:"Easypolicy",domain:"Fintech",salMin:4,salMax:9,size:"Startup",employees:"300+",year:2011,career:"https://easypolicy.com/careers"},
+  {name:"Ensuredit",domain:"Fintech",salMin:5,salMax:10,size:"Startup",employees:"200+",year:2019,career:"https://ensuredit.com/careers/"},
+  {name:"Loop Health",domain:"Healthcare",salMin:8,salMax:16,size:"Startup",employees:"300+",year:2018,career:"https://loophealth.com/careers/"},
+  {name:"Nova Benefits",domain:"Healthcare",salMin:7,salMax:14,size:"Startup",employees:"200+",year:2020,career:"https://novabenefits.in/careers"},
+  {name:"Riskcovry",domain:"Fintech",salMin:7,salMax:14,size:"Startup",employees:"200+",year:2019,career:"https://riskcovry.com/careers/"},
+  {name:"Symbo Platform",domain:"Fintech",salMin:7,salMax:14,size:"Startup",employees:"150+",year:2018,career:"https://symbo.in/careers"},
+  {name:"Vital",domain:"Healthcare",salMin:7,salMax:14,size:"Startup",employees:"150+",year:2020,career:"https://vital.com.sg/careers"},
+
+  // ── HR Tech / WorkTech ──
+  {name:"Springworks (Springrecruit)",domain:"Product",salMin:8,salMax:16,size:"Startup",employees:"200+",year:2014,career:"https://springworks.in/careers/"},
+  {name:"HackerEarth",domain:"Product",salMin:7,salMax:14,size:"Mid-Size",employees:"200+",year:2012,career:"https://hackerearth.com/about/careers/"},
+  {name:"HackerRank India",domain:"Product",salMin:10,salMax:20,size:"MNC",employees:"500+",year:2012,career:"https://hackerrank.com/careers"},
+  {name:"iMocha",domain:"Product",salMin:6,salMax:13,size:"Mid-Size",employees:"300+",year:2015,career:"https://imocha.io/careers/"},
+  {name:"Mettl (Mercer)",domain:"Product",salMin:6,salMax:13,size:"Mid-Size",employees:"300+",year:2010,career:"https://mettl.com/about/careers/"},
+  {name:"Instahyre",domain:"Product",salMin:7,salMax:14,size:"Startup",employees:"100+",year:2015,career:"https://instahyre.com/about-us/"},
+  {name:"Naukri.com (Info Edge)",domain:"Product",salMin:7,salMax:15,size:"Large",employees:"5K+",year:1997,career:"https://info.edgecareers.in/"},
+  {name:"Shine.com",domain:"Product",salMin:5,salMax:10,size:"Mid-Size",employees:"500+",year:2008,career:"https://shine.com/careers"},
+  {name:"Foundit (Monster India)",domain:"Product",salMin:5,salMax:10,size:"Large",employees:"2K+",year:1999,career:"https://foundit.in/careers"},
+  {name:"Apna.co",domain:"Product",salMin:9,salMax:18,size:"Mid-Size",employees:"500+",year:2019,career:"https://apna.co/careers"},
+  {name:"Internshala",domain:"Product",salMin:6,salMax:12,size:"Mid-Size",employees:"300+",year:2012,career:"https://internshala.com/about/careers"},
+  {name:"Cutshort.io",domain:"Product",salMin:7,salMax:14,size:"Startup",employees:"100+",year:2015,career:"https://cutshort.io/careers"},
+  {name:"Hirist.tech",domain:"Product",salMin:5,salMax:10,size:"Startup",employees:"100+",year:2014,career:"https://hirist.tech/company/careers"},
+  {name:"Taggd (PeopleStrong)",domain:"Product",salMin:6,salMax:12,size:"Mid-Size",employees:"800+",year:2012,career:"https://peoplestrong.com/careers/"},
+  {name:"Mercer India",domain:"Consulting",salMin:6,salMax:13,size:"MNC",employees:"3K+",year:1945,career:"https://careers.mercer.com/"},
+  {name:"Aon Hewitt India",domain:"Consulting",salMin:6,salMax:13,size:"MNC",employees:"5K+",year:1919,career:"https://careers.aon.com/"},
+
+  // ── Retail / FMCG Tech ──
+  {name:"Myntra",domain:"Ecommerce",salMin:10,salMax:20,size:"Large",employees:"5K+",year:2007,career:"https://myntra.com/careers"},
+  {name:"Ajio (Reliance Retail)",domain:"Ecommerce",salMin:9,salMax:18,size:"Large",employees:"3K+",year:2016,career:"https://ajio.com/careers"},
+  {name:"Snapdeal",domain:"Ecommerce",salMin:7,salMax:15,size:"Large",employees:"2K+",year:2010,career:"https://snapdeal.com/careers"},
+  {name:"Pepperfry",domain:"Ecommerce",salMin:7,salMax:14,size:"Mid-Size",employees:"2K+",year:2012,career:"https://pepperfry.com/careers/"},
+  {name:"Urban Ladder",domain:"Ecommerce",salMin:7,salMax:14,size:"Mid-Size",employees:"1.5K+",year:2012,career:"https://urbanladder.com/careers"},
+  {name:"Fabindia Tech",domain:"Ecommerce",salMin:5,salMax:10,size:"Mid-Size",employees:"5K+",year:1960,career:"https://fabindia.com/pages/careers"},
+  {name:"Lenskart",domain:"Ecommerce",salMin:8,salMax:16,size:"Large",employees:"5K+",year:2010,career:"https://lenskart.com/careers"},
+  {name:"Purplle",domain:"Ecommerce",salMin:7,salMax:14,size:"Mid-Size",employees:"1K+",year:2011,career:"https://purplle.com/careers"},
+  {name:"Mamaearth (Honasa Consumer)",domain:"Ecommerce",salMin:7,salMax:14,size:"Mid-Size",employees:"1.5K+",year:2016,career:"https://mamaearth.in/careers"},
+  {name:"Sugar Cosmetics Tech",domain:"Ecommerce",salMin:7,salMax:14,size:"Mid-Size",employees:"800+",year:2015,career:"https://sugarcosmetics.com/pages/career"},
+  {name:"Bewakoof",domain:"Ecommerce",salMin:5,salMax:10,size:"Mid-Size",employees:"1K+",year:2012,career:"https://bewakoof.com/careers/"},
+  {name:"Clovia",domain:"Ecommerce",salMin:5,salMax:10,size:"Mid-Size",employees:"800+",year:2013,career:"https://clovia.com/info/careers"},
+  {name:"Zivame",domain:"Ecommerce",salMin:5,salMax:10,size:"Mid-Size",employees:"800+",year:2011,career:"https://zivame.com/careers"},
+  {name:"Boat Lifestyle Tech",domain:"Product",salMin:7,salMax:14,size:"Mid-Size",employees:"1K+",year:2015,career:"https://boat-lifestyle.com/careers"},
+  {name:"Noise (Go Noise)",domain:"Product",salMin:6,salMax:12,size:"Mid-Size",employees:"500+",year:2014,career:"https://gonoise.com/pages/careers"},
+  {name:"Portronics India",domain:"Product",salMin:5,salMax:10,size:"Mid-Size",employees:"500+",year:2010,career:"https://portronics.com/careers/"},
+  {name:"Zebronics India",domain:"Product",salMin:4,salMax:9,size:"Mid-Size",employees:"500+",year:1997,career:"https://zebronics.com/careers"},
+
+  // ── Mobility / EV ──
+  {name:"Ola Electric",domain:"Startup",salMin:8,salMax:18,size:"Large",employees:"3K+",year:2017,career:"https://olaelectric.com/careers"},
+  {name:"Ultraviolette Automative",domain:"Startup",salMin:6,salMax:14,size:"Startup",employees:"400+",year:2015,career:"https://ultraviolette.com/careers"},
+  {name:"Orxa Energies",domain:"Startup",salMin:5,salMax:12,size:"Startup",employees:"150+",year:2017,career:"https://orxaenergies.com/careers/"},
+  {name:"Bounce Infinity (EV)",domain:"Startup",salMin:6,salMax:13,size:"Startup",employees:"500+",year:2018,career:"https://bounce.bike/careers"},
+  {name:"Exponent Energy",domain:"Startup",salMin:7,salMax:15,size:"Startup",employees:"200+",year:2020,career:"https://exponent.energy/careers/"},
+  {name:"Kabira Mobility",domain:"Startup",salMin:5,salMax:11,size:"Startup",employees:"200+",year:2019,career:"https://kabiramobility.com/careers/"},
+  {name:"Log9 Materials",domain:"Startup",salMin:7,salMax:14,size:"Startup",employees:"400+",year:2015,career:"https://log9materials.com/careers/"},
+  {name:"Euler Motors",domain:"Startup",salMin:6,salMax:13,size:"Startup",employees:"300+",year:2018,career:"https://eulermotors.com/careers/"},
+  {name:"Etrio Automobiles",domain:"Startup",salMin:5,salMax:11,size:"Startup",employees:"150+",year:2018,career:"https://etrio.in/careers/"},
+  {name:"Greaves Electric Mobility",domain:"Startup",salMin:5,salMax:11,size:"Mid-Size",employees:"2K+",year:2019,career:"https://greavescotton.com/careers/"},
+  {name:"Tata Motors EV Tech",domain:"Product",salMin:6,salMax:14,size:"MNC",employees:"5K+",year:1945,career:"https://tatamotors.com/careers/"},
+  {name:"Hyundai India Tech (GCC)",domain:"Product",salMin:7,salMax:15,size:"MNC",employees:"3K+",year:1967,career:"https://careers.hyundai.com/"},
+  {name:"Toyota India Tech (GCC)",domain:"Product",salMin:7,salMax:14,size:"MNC",employees:"3K+",year:1937,career:"https://toyota.com/careers/"},
+  {name:"Continental India R&D",domain:"Product",salMin:6,salMax:13,size:"MNC",employees:"5K+",year:1871,career:"https://continental.com/en/career/"},
+  {name:"Bosch Automotive India",domain:"Product",salMin:6,salMax:14,size:"MNC",employees:"10K+",year:1922,career:"https://bosch.in/careers/"},
+  {name:"ZF Friedrichshafen India",domain:"Product",salMin:6,salMax:13,size:"MNC",employees:"3K+",year:1915,career:"https://zf.com/mobile/en/careers/"},
+  {name:"Aptiv India (Delphi)",domain:"Product",salMin:6,salMax:13,size:"MNC",employees:"5K+",year:1994,career:"https://aptiv.com/en/careers"},
+  {name:"Harman International India",domain:"Product",salMin:8,salMax:16,size:"MNC",employees:"5K+",year:1980,career:"https://harman.com/careers"},
+  {name:"Denso India",domain:"Product",salMin:5,salMax:12,size:"MNC",employees:"2K+",year:1949,career:"https://denso.com/in/en/about-us/career/"},
+  {name:"Valeo India",domain:"Product",salMin:5,salMax:12,size:"MNC",employees:"2K+",year:1923,career:"https://valeo.com/en/careers/"},
+];
+
+
+// Size sort order
+const sizeOrder = {Startup:1,"Mid-Size":2,Large:3,MNC:4};
+
+let currentSort = {col:null, asc:true};
+let filtered = [...companies];
+
+function renderTable(data) {
+  const tbody = document.getElementById('tableBody');
+  const noRes = document.getElementById('noResults');
+  document.getElementById('countDisplay').textContent = data.length.toLocaleString();
+  if(data.length === 0) {
+    tbody.innerHTML = '';
+    noRes.style.display = 'block';
+    return;
+  }
+  noRes.style.display = 'none';
+  tbody.innerHTML = data.map((c,i)=>`
+    <tr>
+      <td>
+        <div class="company-name">${i+1}. ${c.name}</div>
+      </td>
+      <td><span class="domain-tag">${c.domain}</span></td>
+      <td>
+        <div class="salary">₹${c.salMin} – ${c.salMax} LPA</div>
+        <div class="salary-sub">For 0–2 yrs exp</div>
+      </td>
+      <td>
+        <span class="size-badge size-${c.size.toLowerCase().replace('-','').replace(' ','')}">${c.size}</span>
+        <div style="font-size:.72rem;color:#64748b;margin-top:3px">${c.employees} emp</div>
+      </td>
+      <td>${c.year}</td>
+      <td><a href="${c.career}" target="_blank" class="career-btn">Apply ↗</a></td>
+    </tr>
+  `).join('');
+}
+
+function applyFilters() {
+  const search = document.getElementById('searchInput').value.toLowerCase();
+  const size = document.getElementById('sizeFilter').value;
+  const domain = document.getElementById('domainFilter').value;
+  const minSal = +document.getElementById('salaryFilter').value;
+  const yearAfter = +document.getElementById('yearFilter').value || 0;
+  const sortVal = document.getElementById('sortSelect').value;
+
+  filtered = companies.filter(c=>{
+    if(search && !c.name.toLowerCase().includes(search)) return false;
+    if(size && c.size !== size) return false;
+    if(domain && c.domain !== domain) return false;
+    if(minSal > 0 && c.salMax < minSal) return false;
+    if(yearAfter && c.year < yearAfter) return false;
+    return true;
+  });
+
+  if(sortVal) {
+    const [col, dir] = sortVal.split('-');
+    const asc = dir === 'asc';
+    filtered.sort((a,b)=>{
+      if(col==='name') return asc ? a.name.localeCompare(b.name) : b.name.localeCompare(a.name);
+      if(col==='salary') return asc ? a.salMin-b.salMin : b.salMax-a.salMax;
+      if(col==='year') return asc ? a.year-b.year : b.year-a.year;
+      if(col==='size') return asc ? sizeOrder[a.size]-sizeOrder[b.size] : sizeOrder[b.size]-sizeOrder[a.size];
+      return 0;
+    });
+  }
+  renderTable(filtered);
+}
+
+function sortBy(col) {
+  const sortSel = document.getElementById('sortSelect');
+  const cur = sortSel.value;
+  const curCol = cur.split('-')[0];
+  const newDir = curCol === col && cur.endsWith('asc') ? 'desc' : 'asc';
+  sortSel.value = `${col}-${newDir}`;
+  applyFilters();
+}
+
+function resetFilters() {
+  document.getElementById('searchInput').value='';
+  document.getElementById('sizeFilter').value='';
+  document.getElementById('domainFilter').value='';
+  document.getElementById('salaryFilter').value=0;
+  document.getElementById('salaryVal').textContent='0';
+  document.getElementById('yearFilter').value='';
+  document.getElementById('sortSelect').value='';
+  applyFilters();
+}
+
+document.getElementById('salaryFilter').addEventListener('input',function(){
+  document.getElementById('salaryVal').textContent = this.value;
+  applyFilters();
+});
+document.getElementById('searchInput').addEventListener('input', applyFilters);
+document.getElementById('sizeFilter').addEventListener('change', applyFilters);
+document.getElementById('domainFilter').addEventListener('change', applyFilters);
+document.getElementById('yearFilter').addEventListener('change', applyFilters);
+document.getElementById('sortSelect').addEventListener('change', applyFilters);
+
+applyFilters();
+</script>
+</body>
+</html>
